@@ -253,7 +253,7 @@ body > .topnav, body > nav.topnav, body > header.topbar, body > header.site-head
   if(accueil) import('/assets/carnet.js?v=10').then(function(m){m.mountHomeNotebook();}).catch(function(){});
   import('/assets/univers.js?v=11').then(function(m){m.mountUnivers(page,ici>=0?ARTICLES[ici]:null);}).catch(function(){});
   /* immersion sonore facultative : désactivée par défaut, voir /assets/audio/README.md */
-  import('/assets/audio-manager.js?v=2').then(function(m){m.mountSound(bar);}).catch(function(){});
+  import('/assets/audio-manager.js?v=3').then(function(m){m.mountSound(bar);}).catch(function(){});
 
   /* Clarity: consentement facultatif, pages publiques uniquement. */
   (function(){

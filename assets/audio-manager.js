@@ -227,7 +227,7 @@ export function mountSound(bar) {
   ui.bouton.addEventListener('click', () => { document.querySelector('.sn-son-inv') && document.querySelector('.sn-son-inv').remove(); if (actif) desactiver(); else activer(); });
   ui.reglage.addEventListener('click', () => { ui.pop.hidden ? ouvrirReglage() : fermerReglage(); });
   ui.curseur.addEventListener('input', () => regler(ui.curseur.value / 100));
-  conteneur.querySelector('.sn-son-test').addEventListener('click', () => jouer('test'));
+  conteneur.querySelector('.sn-son-test').addEventListener('click', () => { const def = registre && registre.evenements.test; if (!def || !source(def)) { bip('test'); return; } jouer('test'); });
   document.addEventListener('click', e => { if (!conteneur.contains(e.target)) fermerReglage(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') fermerReglage(); });
   conteneur.hidden = false;
