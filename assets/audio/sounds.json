@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "_aide": "Registre des bruitages. Pour activer un son : déposer le fichier dans /assets/audio/ puis l'ajouter dans « fichiers » (plusieurs formats possibles, le premier lisible est utilisé). Tant que « fichiers » est vide, l'événement reste silencieux. Voir /assets/audio/README.md.",
+  "volumeParDefaut": 0.5,
+  "evenements": {
+    "activation":          { "description": "Confirmation quand le visiteur active l'immersion sonore", "fichiers": [], "volume": 0.8 },
+    "test":                { "description": "Son d'essai du réglage de volume", "fichiers": [], "volume": 1 },
+    "academie-ouverture":  { "description": "Ouverture de l'Académie (page Mon académie)", "fichiers": [], "volume": 1 },
+    "univers-salon":       { "description": "Choix d'un salon sur le Dragon Radar / dans l'Univers", "fichiers": [], "volume": 0.8 },
+    "carnet-ouverture":    { "description": "Ouverture du carnet de lecture", "fichiers": [], "volume": 0.9 },
+    "planche-tourner":     { "description": "Changement de planche dans la liseuse de mangas", "fichiers": [], "volume": 0.7, "delaiMin": 120 },
+    "visionneuse-ouverture": { "description": "Ouverture d'une image agrandie dans un article", "fichiers": [], "volume": 0.7 },
+    "quiz-validation":     { "description": "Validation d'une réponse de quiz ou d'examen (neutre)", "fichiers": [], "volume": 0.9 },
+    "quiz-juste":          { "description": "Bonne réponse", "fichiers": [], "volume": 0.9 },
+    "quiz-faux":           { "description": "Mauvaise réponse", "fichiers": [], "volume": 0.9 },
+    "article-bouton":      { "description": "Bouton sonore générique dans un article (data-sound=\"article-bouton\")", "fichiers": [], "volume": 0.9 },
+    "transformation-ssj":  { "description": "Transformation Super Saiyan", "fichiers": [], "volume": 1 },
+    "shenron-invocation":  { "description": "Invocation de Shenron (clic sur la bannière Shenron de l'accueil)", "fichiers": [], "volume": 1 }
+  },
+  "declencheurs": [
+    { "selecteur": ".sn-academy-link, .sn-account-mobile", "evenement": "click", "son": "academie-ouverture", "apresNavigation": true },
+    { "selecteur": ".du-point", "evenement": "click", "son": "univers-salon" },
+    { "selecteur": ".cn-trigger", "evenement": "click", "son": "carnet-ouverture", "condition": "[aria-expanded=false]" },
+    { "selecteur": "#sk-test, form[data-quiz]", "evenement": "submit", "son": "quiz-validation" },
+    { "selecteur": ".db-shenron-banner", "evenement": "click", "son": "shenron-invocation" }
+  ]
+}

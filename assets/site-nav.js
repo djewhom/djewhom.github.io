@@ -93,14 +93,14 @@ body > .topnav, body > nav.topnav, body > header.topbar, body > header.site-head
   .sn-in{padding:0 10px;gap:4px}
   .sn-extra{display:block}
   :root{--sn-h:56px}
-  .sn-logo img{height:46px}
+  .sn-logo img{height:38px}
   .sn-bar{background:linear-gradient(90deg,#16602f 0,#145a30 190px,#137063 250px,#12508a 330px,#0a1f4d 100%)}
   .sn-panneau{left:8px;right:8px;width:auto}
   .sn-suite .sn-grille{grid-template-columns:1fr}
   .sn-carte.suiv{text-align:left}
   .sn-haut{right:14px;bottom:16px;width:50px;height:50px}
 }
-@media (max-width:360px){:root{--sn-h:50px}.sn-account-mobile{font-size:12px;padding:0 4px}.sn-btn.sn-mob{font-size:13px;padding:0 5px}}
+@media (max-width:360px){:root{--sn-h:50px}.sn-logo img{height:32px}.sn-account-mobile{font-size:12px;padding:0 4px}.sn-btn.sn-mob{font-size:13px;padding:0 5px}}
 @media (prefers-reduced-motion:reduce){.sn-haut,.sn-carte,.sn-prog{transition:none}}
 @media print{.sn-bar,.sn-haut,.sn-suite{display:none!important}}
 `;
@@ -152,6 +152,7 @@ body > .topnav, body > nav.topnav, body > header.topbar, body > header.site-head
         '<a class="sn-lien' + (page === 'contact' ? ' actif' : '') + '" href="/contact.html">Contact</a>' +
         '<a class="sn-lien sn-discord" href="' + DISCORD + '" target="_blank" rel="noopener">' + IC.discord + 'Discord</a>' +
       '</nav>' +
+      '<div class="sn-son" hidden></div>' +
       '<a class="sn-account-mobile" href="/compte.html">Académie</a>' +
       '<button class="sn-btn sn-mob" type="button" aria-expanded="false" aria-controls="sn-panneau">' + IC.menu + 'Menu</button>' +
     '</div>' +
@@ -251,6 +252,8 @@ body > .topnav, body > nav.topnav, body > header.topbar, body > header.site-head
   if(page === 'article') import('/assets/carnet.js?v=10').then(function(m){m.mountReadingTools(ARTICLES[ici],bar);}).catch(function(){import('/assets/magazine.js?v=6').then(function(m){m.mountReadingTools(ARTICLES[ici],bar);}).catch(function(){});});
   if(accueil) import('/assets/carnet.js?v=10').then(function(m){m.mountHomeNotebook();}).catch(function(){});
   import('/assets/univers.js?v=11').then(function(m){m.mountUnivers(page,ici>=0?ARTICLES[ici]:null);}).catch(function(){});
+  /* immersion sonore facultative : désactivée par défaut, voir /assets/audio/README.md */
+  import('/assets/audio-manager.js?v=2').then(function(m){m.mountSound(bar);}).catch(function(){});
 
   /* Clarity: consentement facultatif, pages publiques uniquement. */
   (function(){

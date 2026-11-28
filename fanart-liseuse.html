@@ -106,6 +106,7 @@ a.btn{color:inherit;text-decoration:none}select.btn{padding-right:6px;background
     var g=groupe(idx);
     if(d>0){var n=g[g.length-1]+1;if(n>=pages.length){fin();return;}idx=n;}
     else{if(idx===0)return;idx=Math.max(0,idx-1);}
+    document.dispatchEvent(new CustomEvent('db-sound',{detail:'planche-tourner'}));
     afficher();
   }
   function fin(){
