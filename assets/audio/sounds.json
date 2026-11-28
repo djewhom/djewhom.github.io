@@ -1,27 +1,141 @@
 {
   "version": 1,
-  "_aide": "Registre des bruitages. Pour activer un son : déposer le fichier dans /assets/audio/ puis l'ajouter dans « fichiers » (plusieurs formats possibles, le premier lisible est utilisé). Tant que « fichiers » est vide, l'événement reste silencieux. Voir /assets/audio/README.md.",
+  "_aide": "Registre des bruitages. Pour activer un son : déposer le fichier dans /assets/audio/ puis l'ajouter dans « fichiers » (plusieurs formats possibles, le premier lisible est utilisé). Tant que « fichiers » est vide, l'événement reste silencieux. Voir /assets/audio/README.md. Les fichiers actuels sont des sons de TEST synthétisés (originaux, libres de droits, générés par tools/generer-sons-test.py) : à remplacer par les sons définitifs.",
   "volumeParDefaut": 0.5,
   "evenements": {
-    "activation":          { "description": "Confirmation quand le visiteur active l'immersion sonore", "fichiers": [], "volume": 0.8 },
-    "test":                { "description": "Son d'essai du réglage de volume", "fichiers": [], "volume": 1 },
-    "academie-ouverture":  { "description": "Ouverture de l'Académie (page Mon académie)", "fichiers": [], "volume": 1 },
-    "univers-salon":       { "description": "Choix d'un salon sur le Dragon Radar / dans l'Univers", "fichiers": [], "volume": 0.8 },
-    "carnet-ouverture":    { "description": "Ouverture du carnet de lecture", "fichiers": [], "volume": 0.9 },
-    "planche-tourner":     { "description": "Changement de planche dans la liseuse de mangas", "fichiers": [], "volume": 0.7, "delaiMin": 120 },
-    "visionneuse-ouverture": { "description": "Ouverture d'une image agrandie dans un article", "fichiers": [], "volume": 0.7 },
-    "quiz-validation":     { "description": "Validation d'une réponse de quiz ou d'examen (neutre)", "fichiers": [], "volume": 0.9 },
-    "quiz-juste":          { "description": "Bonne réponse", "fichiers": [], "volume": 0.9 },
-    "quiz-faux":           { "description": "Mauvaise réponse", "fichiers": [], "volume": 0.9 },
-    "article-bouton":      { "description": "Bouton sonore générique dans un article (data-sound=\"article-bouton\")", "fichiers": [], "volume": 0.9 },
-    "transformation-ssj":  { "description": "Transformation Super Saiyan", "fichiers": [], "volume": 1 },
-    "shenron-invocation":  { "description": "Invocation de Shenron (clic sur la bannière Shenron de l'accueil)", "fichiers": [], "volume": 1 }
+    "activation": {
+      "description": "Confirmation quand le visiteur active l'immersion sonore",
+      "fichiers": [
+        "activation.ogg",
+        "activation.mp3"
+      ],
+      "volume": 0.8
+    },
+    "test": {
+      "description": "Son d'essai du réglage de volume",
+      "fichiers": [
+        "quiz-validation.ogg",
+        "quiz-validation.mp3"
+      ],
+      "volume": 1
+    },
+    "academie-ouverture": {
+      "description": "Ouverture de l'Académie (page Mon académie)",
+      "fichiers": [
+        "academie-ouverture.ogg",
+        "academie-ouverture.mp3"
+      ],
+      "volume": 1
+    },
+    "univers-salon": {
+      "description": "Choix d'un salon sur le Dragon Radar / dans l'Univers",
+      "fichiers": [
+        "univers-salon.ogg",
+        "univers-salon.mp3"
+      ],
+      "volume": 0.8
+    },
+    "carnet-ouverture": {
+      "description": "Ouverture du carnet de lecture",
+      "fichiers": [
+        "carnet-ouverture.ogg",
+        "carnet-ouverture.mp3"
+      ],
+      "volume": 0.9
+    },
+    "planche-tourner": {
+      "description": "Changement de planche dans la liseuse de mangas",
+      "fichiers": [
+        "planche-tourner.ogg",
+        "planche-tourner.mp3"
+      ],
+      "volume": 0.7,
+      "delaiMin": 120
+    },
+    "visionneuse-ouverture": {
+      "description": "Ouverture d'une image agrandie dans un article",
+      "fichiers": [
+        "visionneuse-ouverture.ogg",
+        "visionneuse-ouverture.mp3"
+      ],
+      "volume": 0.7
+    },
+    "quiz-validation": {
+      "description": "Validation d'une réponse de quiz ou d'examen (neutre)",
+      "fichiers": [
+        "quiz-validation.ogg",
+        "quiz-validation.mp3"
+      ],
+      "volume": 0.9
+    },
+    "quiz-juste": {
+      "description": "Bonne réponse",
+      "fichiers": [
+        "quiz-juste.ogg",
+        "quiz-juste.mp3"
+      ],
+      "volume": 0.9
+    },
+    "quiz-faux": {
+      "description": "Mauvaise réponse",
+      "fichiers": [
+        "quiz-faux.ogg",
+        "quiz-faux.mp3"
+      ],
+      "volume": 0.9
+    },
+    "article-bouton": {
+      "description": "Bouton sonore générique dans un article (data-sound=\"article-bouton\")",
+      "fichiers": [
+        "article-bouton.ogg",
+        "article-bouton.mp3"
+      ],
+      "volume": 0.9
+    },
+    "transformation-ssj": {
+      "description": "Transformation Super Saiyan",
+      "fichiers": [
+        "transformation-ssj.ogg",
+        "transformation-ssj.mp3"
+      ],
+      "volume": 1
+    },
+    "shenron-invocation": {
+      "description": "Invocation de Shenron (clic sur la bannière Shenron de l'accueil)",
+      "fichiers": [
+        "shenron-invocation.ogg",
+        "shenron-invocation.mp3"
+      ],
+      "volume": 1
+    }
   },
   "declencheurs": [
-    { "selecteur": ".sn-academy-link, .sn-account-mobile", "evenement": "click", "son": "academie-ouverture", "apresNavigation": true },
-    { "selecteur": ".du-point", "evenement": "click", "son": "univers-salon" },
-    { "selecteur": ".cn-trigger", "evenement": "click", "son": "carnet-ouverture", "condition": "[aria-expanded=false]" },
-    { "selecteur": "#sk-test, form[data-quiz]", "evenement": "submit", "son": "quiz-validation" },
-    { "selecteur": ".db-shenron-banner", "evenement": "click", "son": "shenron-invocation" }
+    {
+      "selecteur": ".sn-academy-link, .sn-account-mobile",
+      "evenement": "click",
+      "son": "academie-ouverture",
+      "apresNavigation": true
+    },
+    {
+      "selecteur": ".du-point",
+      "evenement": "click",
+      "son": "univers-salon"
+    },
+    {
+      "selecteur": ".cn-trigger",
+      "evenement": "click",
+      "son": "carnet-ouverture",
+      "condition": "[aria-expanded=false]"
+    },
+    {
+      "selecteur": "#sk-test, form[data-quiz]",
+      "evenement": "submit",
+      "son": "quiz-validation"
+    },
+    {
+      "selecteur": ".db-shenron-banner",
+      "evenement": "click",
+      "son": "shenron-invocation"
+    }
   ]
 }

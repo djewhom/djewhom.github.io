@@ -21,3 +21,6 @@ Le système est **facultatif** : aucun son n'est joué avant que le visiteur ait
 
 ## Tester sans fichiers
 Ouvrir le site avec `?sondebug=1` (une fois) : les événements sans fichier jouent un petit bip distinct et s'affichent dans la console. `?sondebug=0` pour désactiver.
+
+## Sons actuels = sons de test
+Les 12 fichiers présents (`.ogg` + `.mp3`) sont des **sons de test synthétisés**, originaux et libres de droits, générés par `tools/generer-sons-test.py` (numpy/scipy/ffmpeg). Ils servent à valider l'infrastructure ; aucun n'est tiré de Dragon Ball, de la Toei ou d'un jeu. Pour les remplacer : déposer le nouveau fichier avec le même nom (ou changer le nom dans `sounds.json`). Les sons de l'anime et des jeux sont protégés : ne pas les déposer ici.
