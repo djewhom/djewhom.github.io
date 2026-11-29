@@ -1,0 +1,17 @@
+LE CANON ARTISTIQUE — TORIYAMA EST-IL LE GARANT DU CANON Z ?
+Dossier de transmission à Claude — 29/11/2026
+
+VERSION QUI FAIT FOI
+Canon-artistique-PREVISUALISATION.html : original récupéré dans la bibliothèque ChatGPT, version 1 (54 154 octets).
+SHA-256 de l'original : e2536c17c678f17aced22391ccf91cdeca13598bebed485b52358b85c589c455.
+Déposé intact et relu après écriture sur GitHub ; ne pas réécrire, corriger ou substituer la démonstration de Mihawkis.
+Ce fichier conserve sa mention de travail/noindex, ses emplacements d'illustrations et sa galerie historique. Il fait foi pour le texte, pas pour l'autorisation de publier les images.
+Canon-artistique-apercu.pdf : original récupéré (1 144 001 octets) ; aperçu visuel seulement. Non transféré sur GitHub par la session ChatGPT, à déposer depuis le fichier joint au dossier de transmission.
+Le PNG du douanier (1536 × 1024) est également retrouvé et fourni séparément ; le SVG/HTML symbolique créé pour cette transmission est déjà sur la branche.
+Les figures nouvelles sont des propositions visuelles, pas des modifications du texte source.
+
+INTÉGRATION
+Branche preview-canon-artistique, basée sur main. Ne pas fusionner ni publier avant validation.
+Claude préparera index.html séparément à partir du texte de référence intact, après validation des illustrations et des droits. Conserver la catégorie La méthode et le module 03 Registres narratifs comme destination proposée. Les fichiers partagés, le menu, l'accueil, le sitemap et le cursus n'ont pas été modifiés.
+Voir IMAGES.md pour les origines, emplacements proposés, décisions de tri et éléments manquants.
+Attention : le dépôt GitHub est public, même pour les branches de travail. Ne pas diffuser de nouveaux extraits protégés sans validation de leur usage.
