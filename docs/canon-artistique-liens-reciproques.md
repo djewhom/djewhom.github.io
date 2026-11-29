@@ -1,0 +1,3 @@
+# Canon artistique : liens réciproques proposés (non appliqués)
+URL vérifiées : Trois cercles `/Les-3-cercles-de-lectures/article-3cercles_7.html` (#premier-niveau, #deuxieme-niveau, #troisieme-niveau) · Retcon `/Article-Retcon/article-retcon.html` · Super Saiyan `/Article-Super-Saiyan/#ssj-registres` · Gotenks `/Article-Gotenks-SSJ3/` · Gros Buu/Super Buu `/Article-Gros-Buu-Super-Buu/` · Lecture fluide `/Article-Lecture-Fluide/` · Genre littéraire `/Article-Genre-Litteraire/`.
+Sens entrant (à ajouter dans chacun, « Pour prolonger », avec accord de Mihawkis) : depuis Trois cercles (cercle 2), Retcon (distinguer retcon et changement de registre), Gotenks, Gros Buu/Super Buu, Lecture fluide. Ne pas assimiler un nerf à un retcon ni le changement de registre à un retcon.
