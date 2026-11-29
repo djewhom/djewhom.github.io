@@ -187,3 +187,4 @@ Format : `JJ/MM — IA — ce qui a été fait (fichiers principaux)`. Ajouter e
 - 20 emplacements de planches : source, qualité et droits à établir ; jauge du contrat de lecture, affiches de formules et sismographe original manquent.
 - Hypothèses historiques et entretiens (Torishima, Kondō, Takeda, Toriyama) à sourcer ; encadré « Chantiers de relecture » à retirer avant publication.
 
+- 29/11 — Claude — Canon artistique : `images/douanier-interieur.png` déposé sur la branche `preview-canon-artistique` (reçu de Dje, image générée par IA avec personnages protégés : droits non tranchés). Non inséré dans l'article : emplacement à valider. Le PDF d'aperçu n'est toujours pas reçu.
