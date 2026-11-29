@@ -107,6 +107,8 @@ ChatGPT produit l'image → Dje la dépose dans le dépôt → Claude l'intègre
 - Article « Le canon Z » (registre narratif, image du douanier) à publier, avec passerelles depuis Retcon, 3 cercles et le module 03 du Cursus.
 - Bandeau aléatoire du Cursus quand plusieurs visuels seront déposés.
 
+- Site de brouillons privé (décision Dje 29/11) : dépôt privé `dragonballogy-brouillons` + Cloudflare Pages (ou Netlify) + accès protégé, sous-domaine `brouillons.dragonballogy.com` (CNAME chez OVH, par Dje). Claude prépare la structure et y déplace Genre littéraire et Canon artistique ; Dje crée le compte hébergeur. Rappel : le dépôt principal est public, un brouillon n'y est pas privé.
+
 ## 6. À vérifier
 
 - `sitemap.xml` ne contient pas les articles des dépôts séparés (3 cercles, Retcon, Vraie fin, SSJ3, Ultra Buu, Super vs Kid).
