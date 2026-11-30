@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "date": "2026-11-30",
+  "objet": "Référentiel de vocabulaire commun à Mihawkis, Claude et ChatGPT. Définitions synthétiques adossées aux articles ; les propositions restent provisoires.",
+  "regles": [
+    "Consulter ce lexique avant toute analyse, rédaction, révision, infographie ou nouveau concept.",
+    "Réemployer naturellement le terme exact lorsqu’il apporte une distinction utile ; aucune obligation de densité ni répétition artificielle.",
+    "Varier les formulations autour du concept sans en déplacer le sens. Expliquer brièvement la première occurrence si le lecteur en a besoin, puis faire une passerelle vers la source lorsque pertinent.",
+    "Distinguer fait du manga, hypothèse interprétative, concept et exemple. Ne pas inventer d’intention ni de définition validée.",
+    "Enrichir progressivement le référentiel : identifiant stable, synonymes, définition, source, statut, exemples et limites. Une idée nouvelle est une proposition jusqu’à validation de Mihawkis.",
+    "Ne pas remplacer silencieusement le vocabulaire historique d’un article ; signaler les divergences au lieu de les masquer.",
+    "Le glossaire lecteur existant dans assets/study.js est distinct : ne publier de nouvelles définitions qu’après validation éditoriale ; prévoir une source commune lors de son évolution."
+  ],
+  "termes": [
+    {
+      "id": "premier-cercle",
+      "terme": "Premier cercle — cohérence interne",
+      "alias": [
+        "1er cercle",
+        "cohérence interne",
+        "logique interne"
+      ],
+      "definition": "Lire la scène à partir des règles de l’univers, de la logique des personnages et de la suspension consentie d’incrédulité.",
+      "source": "https://dragonballogy.com/Les-3-cercles-de-lectures/article-3cercles_7.html#premier-niveau",
+      "statut": "défini dans le corpus",
+      "limites": "Commencer ici ; ne pas inventer une règle pour sauver une scène.",
+      "exemples": []
+    },
+    {
+      "id": "deuxieme-cercle",
+      "terme": "Deuxième cercle — intention de l’auteur",
+      "alias": [
+        "2e cercle",
+        "second cercle",
+        "intention de l’auteur"
+      ],
+      "definition": "Examiner les choix de l’auteur, leur fonction narrative et les effets sur le lecteur lorsque la logique interne ne suffit pas.",
+      "source": "https://dragonballogy.com/Les-3-cercles-de-lectures/article-3cercles_7.html#deuxieme-niveau",
+      "statut": "défini dans le corpus",
+      "limites": "Distinguer fonction observable et intention supposée.",
+      "exemples": []
+    },
+    {
+      "id": "troisieme-cercle",
+      "terme": "Troisième cercle — cohérence méta",
+      "alias": [
+        "3e cercle",
+        "cohérence méta"
+      ],
+      "definition": "Examiner les facteurs extérieurs à la démarche narrative ou artistique, notamment économiques, éditoriaux et commerciaux.",
+      "source": "https://dragonballogy.com/Les-3-cercles-de-lectures/article-3cercles_7.html#troisieme-niveau",
+      "statut": "défini dans le corpus",
+      "limites": "Dernier recours ; ne pas invoquer le contexte externe sans nécessité ni preuve.",
+      "exemples": []
+    },
+    {
+      "id": "boost-magique",
+      "terme": "Boost magique",
+      "alias": [
+        "boosts magiques",
+        "boosté",
+        "boost magic"
+      ],
+      "definition": "Performance ponctuelle excédant les capacités préalablement établies, sans explication interne satisfaisante.",
+      "source": "https://dragonballogy.com/Article-Shin-Kikoho/#definition",
+      "statut": "défini dans le corpus",
+      "limites": "Étiquette provisoire ; le résultat observable compte, non l’intention de l’auteur. Ne désigne pas une magie diégétique.",
+      "exemples": []
+    },
+    {
+      "id": "nerf-magique",
+      "terme": "Nerf magique",
+      "alias": [
+        "nerfs magiques",
+        "nerfé",
+        "nerf magic"
+      ],
+      "definition": "Disparition ou diminution apparente et ponctuelle d’une capacité préalablement établie, sans explication interne satisfaisante.",
+      "source": "https://dragonballogy.com/Article-Shin-Kikoho/#definition",
+      "statut": "défini dans le corpus",
+      "limites": "Étiquette provisoire ; ne pas attribuer automatiquement l’écart à l’un des deux combattants.",
+      "exemples": [
+        "https://dragonballogy.com/Article-Commando-Ginyu/#nerf-magique"
+      ]
+    },
+    {
+      "id": "retcon",
+      "terme": "Retcon",
+      "alias": [
+        "retcon fonctionnel",
+        "retcons"
+      ],
+      "definition": "Connexion ou sens inventé après coup et greffé rétroactivement sur un élément antérieur du récit.",
+      "source": "https://dragonballogy.com/Article-Retcon/article-retcon.html",
+      "statut": "défini dans le corpus",
+      "limites": "Ne pas confondre avec une révélation préparée ; établir le niveau de certitude. Un retcon n’est pas nécessairement une faute.",
+      "exemples": []
+    },
+    {
+      "id": "revelation",
+      "terme": "Révélation (au sens du dossier Retcon)",
+      "alias": [
+        "révélation préparée"
+      ],
+      "definition": "Dévoilement d’une connexion que l’auteur avait conçue auparavant, par opposition à une connexion inventée rétroactivement.",
+      "source": "https://dragonballogy.com/Article-Retcon/article-retcon.html",
+      "statut": "défini dans le corpus",
+      "limites": "Le glossaire général peut employer révélation au sens plus large d’information dévoilée ; préciser le sens dans l’opposition retcon/révélation.",
+      "exemples": []
+    },
+    {
+      "id": "registre-narratif",
+      "terme": "Registre narratif",
+      "alias": [
+        "registres narratifs",
+        "registre comique",
+        "registre dramatique"
+      ],
+      "definition": "Mode de mise en scène donnant à un événement sa fonction et sa portée, par exemple un gag spectaculaire ou un effet dramatique.",
+      "source": "https://dragonballogy.com/Article-Retcon/article-retcon.html",
+      "statut": "employé dans le corpus — définition de travail",
+      "limites": "Ne pas comparer mécaniquement des exploits issus de registres différents ; concept à approfondir avec Mihawkis.",
+      "exemples": []
+    },
+    {
+      "id": "grammaire-rapports-force",
+      "terme": "Grammaire des rapports de force",
+      "alias": [
+        "grammaire du récit",
+        "grammaire narrative"
+      ],
+      "definition": "Ensemble des repères de puissance assimilés par le lecteur à partir des scènes et des règles établies.",
+      "source": "https://dragonballogy.com/Article-Shin-Kikoho/",
+      "statut": "employé dans le corpus — définition de travail",
+      "limites": "Ne pas transformer des valeurs symboliques ou des estimations en mesures canoniques.",
+      "exemples": []
+    },
+    {
+      "id": "predictibilite-narrative",
+      "terme": "Prédictibilité narrative",
+      "alias": [
+        "test de prédictibilité",
+        "test de prédictibilité narrative"
+      ],
+      "definition": "Se replacer avant la scène et confronter ce que les règles déjà assimilées rendent possible à ce que le récit montre ensuite.",
+      "source": "https://dragonballogy.com/Article-Shin-Kikoho/#test",
+      "statut": "défini dans le corpus",
+      "limites": "Ne pas exiger que le lecteur devine tous les événements ; un test ne prouve pas une incohérence à lui seul.",
+      "exemples": []
+    },
+    {
+      "id": "lecture-fluide-emotionnelle",
+      "terme": "Lecture fluide et émotionnelle",
+      "alias": [
+        "lecture fluide",
+        "lecture émotionnelle"
+      ],
+      "definition": "Lecture dans laquelle le récit fournit au lecteur les repères nécessaires à l’arc en cours, tandis que les scènes gagnent une portée émotionnelle à la lumière des arcs précédents.",
+      "source": "https://dragonballogy.com/Article-Lecture-Fluide/",
+      "statut": "employé dans le corpus — définition de travail",
+      "limites": "Ne pas présumer que toute résonance entre scènes est volontairement préparée.",
+      "exemples": []
+    },
+    {
+      "id": "micro-resolution",
+      "terme": "Micro-résolution narrative",
+      "alias": [
+        "micro-résolution",
+        "clôture relationnelle"
+      ],
+      "definition": "Proposition de terme pour un détail qui rend perceptible la résolution d’une relation ou d’un fil secondaire sans exposition développée.",
+      "source": null,
+      "statut": "proposition à affiner avec Mihawkis",
+      "limites": "Exemple de travail : Dendé et Vegeta, de Namek à Buu ; voir banque-manga.json, parallèle dende-vegeta-namek-buu.",
+      "exemples": []
+    },
+    {
+      "id": "cloture-emotionnelle",
+      "terme": "Clôture émotionnelle",
+      "alias": [
+        "clôtures narratives",
+        "langage graphique de la fin"
+      ],
+      "definition": "Proposition de terme pour le sentiment d’achèvement produit chez le lecteur par la résolution humaine et graphique d’une aventure, au-delà de la fin du combat.",
+      "source": null,
+      "statut": "proposition à affiner avec Mihawkis",
+      "limites": "Exemples de travail : portraits, retrouvailles, Gohan en costume, départ d’Oob. Ne pas confondre avec un terme définitivement validé.",
+      "exemples": []
+    }
+  ]
+}
