@@ -204,3 +204,5 @@ Format : `JJ/MM — IA — ce qui a été fait (fichiers principaux)`. Ajouter e
 - 30/11 — ChatGPT — Banque manga : 11 captures déposées individuellement sur Google Drive (Cell et Buu), catalogue v2 enrichi de mots-clés et du parallèle Dendé–Vegeta ; méthode de réemploi transversal inscrite ci-dessus. Aucun article ni accès public modifié.
 
 - 30/11 — ChatGPT — Référentiel lexical commun `docs/lexique-dragonballogique.json` créé (13 entrées, définitions de travail sourcées et propositions distinguées) ; règle de réemploi spontané et naturel inscrite ci-dessus. Aucun article ni glossaire public modifié ; formulations à affiner avec Mihawkis et Claude.
+
+- 30/11 — ChatGPT — À la demande de Mihawkis, mise en ligne de la version recentrée « Dragon Ball : faut-il vraiment tout relier entre les arcs ? » (branche de relecture, 15 captures existantes), à URL inchangée. Titre harmonisé dans l’accueil, le menu et le cursus ; références et illustrations supplémentaires à compléter. Aucun nouveau scan publié ; deuxième article inchangé. Rendu navigateur non testé.

@@ -16,7 +16,7 @@
   var ARTICLES = [
     { g:'La méthode',   n:'01', t:'Les 3 cercles de lecture',                u:'/Les-3-cercles-de-lectures/article-3cercles_7.html', p:'/les-3-cercles-de-lectures/' },
     { g:'La méthode',   n:'02', t:"Qu'est-ce qu'un retcon ?",               u:'/Article-Retcon/article-retcon.html',              p:'/article-retcon/' },
-    { g:'La méthode',   n:'14', t:'Dragon Ball, une lecture fluide et émotionnelle', u:'/Article-Lecture-Fluide/', p:'/article-lecture-fluide/', comments:false },
+    { g:'La méthode',   n:'14', t:'Dragon Ball : faut-il vraiment tout relier entre les arcs ?', u:'/Article-Lecture-Fluide/', p:'/article-lecture-fluide/', comments:false },
     { g:'Les analyses', n:'03', t:"Dragon Ball devait s'arrêter à Freezer", u:'/La-vraie-fin-de-DB/',                             p:'/la-vraie-fin-de-db/' },
     { g:'Les analyses', n:'04', t:"L'énigme C-16",                          u:'/article-c16.html',                                p:'/article-c16.html' },
     { g:'Les analyses', n:'05', t:'Goku SSJ3 vs Gros Buu',                  u:'/Goku-SSJ3-vs-gros-Buu/',                          p:'/goku-ssj3-vs-gros-buu/' },
