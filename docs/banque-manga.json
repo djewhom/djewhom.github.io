@@ -3954,6 +3954,74 @@
       "edition": null,
       "status": "capture retrouvée et contrôlée visuellement ; stockée sur Drive et intégrée à l’article",
       "droits": "à vérifier"
+    },
+    {
+      "id": "buu-tenshinhan-intercepte-attaque-buu",
+      "arc": "Buu",
+      "scene": "Buu est surpris par l’interception de son attaque énergétique.",
+      "personnages": [
+        "Buu",
+        "Tenshinhan"
+      ],
+      "themes": [
+        "interception",
+        "intervention ponctuelle",
+        "caméo"
+      ],
+      "original": "Capture d'écran 2025-09-28 103346.png",
+      "stockage": {
+        "support": "Google Drive",
+        "dossier": "Dragonballogy - Banque manga",
+        "chemin": "Buu/buu-tenshinhan-intercepte-attaque-buu.png"
+      },
+      "repo": null,
+      "path": null,
+      "chapitre": null,
+      "tome": null,
+      "page": null,
+      "edition": null,
+      "droits": "à vérifier",
+      "status": "stockée et contrôlée ; à intégrer ultérieurement",
+      "usage": "Épilogue de l’article Shin Kikōhō : Tenshinhan = caméo, selon Mihawkis",
+      "usages_possibles": [
+        "Épilogue du Shin Kikōhō",
+        "Rôle narratif de Tenshinhan"
+      ]
+    },
+    {
+      "id": "buu-tenshinhan-cameo-face-a-buu",
+      "arc": "Buu",
+      "scene": "Tenshinhan apparaît devant Gohan et Buu ; Buu le traite d’insecte.",
+      "personnages": [
+        "Tenshinhan",
+        "Gohan",
+        "Buu"
+      ],
+      "themes": [
+        "caméo",
+        "faire-valoir",
+        "écart de puissance",
+        "intervention ponctuelle"
+      ],
+      "original": "Capture d'écran 2025-09-28 103425.png",
+      "stockage": {
+        "support": "Google Drive",
+        "dossier": "Dragonballogy - Banque manga",
+        "chemin": "Buu/buu-tenshinhan-cameo-face-a-buu.png"
+      },
+      "repo": null,
+      "path": null,
+      "chapitre": null,
+      "tome": null,
+      "page": null,
+      "edition": null,
+      "droits": "à vérifier",
+      "status": "stockée et contrôlée ; à intégrer ultérieurement",
+      "usage": "Épilogue de l’article Shin Kikōhō : Tenshinhan = caméo, selon Mihawkis",
+      "usages_possibles": [
+        "Épilogue du Shin Kikōhō",
+        "Rôle narratif de Tenshinhan"
+      ]
     }
   ],
   "paralleles": [
@@ -4007,6 +4075,19 @@
         "Évolution de Vegeta"
       ],
       "status": "les cinq captures sont stockées ; références bibliographiques à vérifier"
+    }
+  ],
+  "notes_editoriales": [
+    {
+      "article": "Article-Shin-Kikoho/index.html",
+      "emplacement": "épilogue",
+      "titre": "Ten = caméo",
+      "captures": [
+        "buu-tenshinhan-intercepte-attaque-buu",
+        "buu-tenshinhan-cameo-face-a-buu"
+      ],
+      "statut": "à intégrer plus tard, sur instruction de Mihawkis",
+      "observation": "Rapprocher le rôle ponctuel de Tenshinhan dans l’arc Buu du dossier Shin Kikōhō ; ne pas qualifier automatiquement ce passage de boost magique."
     }
   ]
 }
