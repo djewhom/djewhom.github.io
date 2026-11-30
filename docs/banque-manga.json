@@ -3714,6 +3714,167 @@
         "Clôtures narratives",
         "Lecture fluide et émotionnelle"
       ]
+    },
+    {
+      "id": "namek-dende-refuse-de-soigner-vegeta",
+      "arc": "Namek",
+      "scene": "Dendé refuse de soigner Vegeta blessé, en rappelant que celui-ci a tué beaucoup de ses amis.",
+      "personnages": [
+        "Dendé",
+        "Vegeta"
+      ],
+      "themes": [
+        "guérison",
+        "refus",
+        "victimes nameks",
+        "Zenkai",
+        "mémoire des actes"
+      ],
+      "usage": "Première étape : refus motivé par les actes de Vegeta.",
+      "chapitre": null,
+      "tome": null,
+      "page": null,
+      "edition": null,
+      "original": "image(20261130-110252).png",
+      "nom_propose": "Namek/namek-dende-refuse-de-soigner-vegeta.png",
+      "stockage": {
+        "support": "Google Drive",
+        "dossier": "Dragonballogy - Banque manga",
+        "chemin": "Namek/namek-dende-refuse-de-soigner-vegeta.png"
+      },
+      "repo": null,
+      "path": null,
+      "status": "capture contrôlée et stockée dans la banque de travail Google Drive ; aucune nouvelle publication sur le site",
+      "droits": "à vérifier",
+      "usages_possibles": [
+        "Clôtures narratives",
+        "Lecture fluide et émotionnelle",
+        "Évolution de Vegeta",
+        "Rappels et parallèles entre arcs",
+        "Zenkai"
+      ]
+    },
+    {
+      "id": "namek-gohan-demande-a-dende-de-soigner-vegeta",
+      "arc": "Namek",
+      "scene": "Gohan demande à Dendé de soigner Vegeta pendant la transformation de Freezer.",
+      "personnages": [
+        "Gohan",
+        "Dendé",
+        "Vegeta",
+        "Krilin",
+        "Freezer"
+      ],
+      "themes": [
+        "guérison",
+        "médiation",
+        "alliance de circonstance",
+        "Zenkai"
+      ],
+      "usage": "Deuxième étape : intervention de Gohan.",
+      "chapitre": null,
+      "tome": null,
+      "page": null,
+      "edition": null,
+      "original": "image(20261130-110251).png",
+      "nom_propose": "Namek/namek-gohan-demande-a-dende-de-soigner-vegeta.png",
+      "stockage": {
+        "support": "Google Drive",
+        "dossier": "Dragonballogy - Banque manga",
+        "chemin": "Namek/namek-gohan-demande-a-dende-de-soigner-vegeta.png"
+      },
+      "repo": null,
+      "path": null,
+      "status": "capture contrôlée et stockée dans la banque de travail Google Drive ; aucune nouvelle publication sur le site",
+      "droits": "à vérifier",
+      "usages_possibles": [
+        "Clôtures narratives",
+        "Lecture fluide et émotionnelle",
+        "Évolution de Vegeta",
+        "Rappels et parallèles entre arcs",
+        "Zenkai"
+      ]
+    },
+    {
+      "id": "namek-dende-soigne-vegeta",
+      "arc": "Namek",
+      "scene": "Dendé rejoint Vegeta et le soigne ; Gohan remercie Dendé.",
+      "personnages": [
+        "Dendé",
+        "Vegeta",
+        "Gohan",
+        "Piccolo",
+        "Krilin",
+        "Freezer"
+      ],
+      "themes": [
+        "guérison",
+        "alliance de circonstance",
+        "Zenkai"
+      ],
+      "usage": "Troisième étape : Dendé accepte de le guérir.",
+      "chapitre": null,
+      "tome": null,
+      "page": null,
+      "edition": null,
+      "original": "image(20261130-110440).png",
+      "nom_propose": "Namek/namek-dende-soigne-vegeta.png",
+      "stockage": {
+        "support": "Google Drive",
+        "dossier": "Dragonballogy - Banque manga",
+        "chemin": "Namek/namek-dende-soigne-vegeta.png"
+      },
+      "repo": null,
+      "path": null,
+      "status": "capture contrôlée et stockée dans la banque de travail Google Drive ; aucune nouvelle publication sur le site",
+      "droits": "à vérifier",
+      "usages_possibles": [
+        "Clôtures narratives",
+        "Lecture fluide et émotionnelle",
+        "Évolution de Vegeta",
+        "Rappels et parallèles entre arcs",
+        "Zenkai"
+      ]
+    },
+    {
+      "id": "namek-vegeta-frappe-dende-apres-guerison",
+      "arc": "Namek",
+      "scene": "Après sa guérison, Vegeta frappe Dendé, le menace et se croit devenu Super Saiyan.",
+      "personnages": [
+        "Vegeta",
+        "Dendé"
+      ],
+      "themes": [
+        "ingratitude",
+        "cruauté",
+        "guérison",
+        "Zenkai",
+        "rédemption",
+        "évolution de Vegeta"
+      ],
+      "usage": "Quatrième étape : la violence de Vegeta accentue le contraste avec la fin de Buu.",
+      "chapitre": null,
+      "tome": null,
+      "page": null,
+      "edition": null,
+      "original": "image(20261130-110503).png",
+      "nom_propose": "Namek/namek-vegeta-frappe-dende-apres-guerison.png",
+      "stockage": {
+        "support": "Google Drive",
+        "dossier": "Dragonballogy - Banque manga",
+        "chemin": "Namek/namek-vegeta-frappe-dende-apres-guerison.png"
+      },
+      "repo": null,
+      "path": null,
+      "status": "capture contrôlée et stockée dans la banque de travail Google Drive ; aucune nouvelle publication sur le site",
+      "droits": "à vérifier",
+      "usages_possibles": [
+        "Clôtures narratives",
+        "Lecture fluide et émotionnelle",
+        "Évolution de Vegeta",
+        "Rappels et parallèles entre arcs",
+        "Zenkai"
+      ]
     }
   ],
   "paralleles": [
@@ -3723,8 +3884,27 @@
       "scenes": [
         {
           "arc": "Namek",
-          "scene": "Vegeta demande à Dendé de le guérir après la blessure volontaire pour bénéficier d'un Zenkai ; Dendé refuse d'abord.",
-          "status": "capture exacte à fournir ou retrouver"
+          "capture_id": "namek-dende-refuse-de-soigner-vegeta",
+          "scene": "Dendé refuse de soigner Vegeta blessé, en rappelant que celui-ci a tué beaucoup de ses amis.",
+          "status": "stockée"
+        },
+        {
+          "arc": "Namek",
+          "capture_id": "namek-gohan-demande-a-dende-de-soigner-vegeta",
+          "scene": "Gohan demande à Dendé de soigner Vegeta pendant la transformation de Freezer.",
+          "status": "stockée"
+        },
+        {
+          "arc": "Namek",
+          "capture_id": "namek-dende-soigne-vegeta",
+          "scene": "Dendé rejoint Vegeta et le soigne ; Gohan remercie Dendé.",
+          "status": "stockée"
+        },
+        {
+          "arc": "Namek",
+          "capture_id": "namek-vegeta-frappe-dende-apres-guerison",
+          "scene": "Après sa guérison, Vegeta frappe Dendé, le menace et se croit devenu Super Saiyan.",
+          "status": "stockée"
         },
         {
           "arc": "Buu",
@@ -3732,20 +3912,22 @@
           "status": "stockée"
         }
       ],
-      "observation": "Mihawkis relève le contraste entre le refus initial et l'acceptation immédiate de Dendé lorsque Goku lui demande de soigner Vegeta en premier. Micro-résolution possible de l'évolution des relations entre personnages.",
-      "nature": "lecture narrative ; ne pas affirmer un rappel intentionnel de Toriyama sans preuve",
+      "observation": "Sur Namek, Dendé refuse de guérir Vegeta parce que celui-ci a tué beaucoup de ses amis. Gohan intervient ; Dendé le soigne finalement et Vegeta le frappe puis le menace. Après Buu, Goku demande de soigner Vegeta en premier et Dendé accepte immédiatement. Le contraste entre les réactions de Dendé et la place de Vegeta dans le groupe rend perceptible une évolution relationnelle sans exposition supplémentaire.",
+      "nature": "Faits visibles dans les captures ; micro-résolution et rapprochement inter-arcs proposés par Mihawkis. Ne pas affirmer une intention de rappel délibérée de Toriyama sans preuve.",
       "themes": [
         "évolution de Vegeta",
         "rédemption",
         "guérison",
         "rappels entre arcs",
-        "micro-résolution"
+        "micro-résolution",
+        "clôture émotionnelle"
       ],
       "usages_possibles": [
         "Clôtures narratives",
         "Lecture fluide et émotionnelle",
         "Évolution de Vegeta"
-      ]
+      ],
+      "status": "les cinq captures sont stockées ; références bibliographiques à vérifier"
     }
   ]
 }
