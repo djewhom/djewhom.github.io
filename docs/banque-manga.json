@@ -1,7 +1,7 @@
 {
-  "version": 1,
+  "version": 2,
   "date": "2026-11-30",
-  "description": "Catalogue de travail des extraits existants et des nouvelles captures reçues (receptions : fichiers non encore déposés). Aucun nouveau scan publié, aucune référence de pagination inventée. Les légendes sont des métadonnées éditoriales et non une validation de la provenance.",
+  "description": "Catalogue de travail des extraits existants et des nouvelles captures reçues, avec stockage de travail Google Drive, mots-clés et parallèles narratifs. Aucun nouveau scan publié dans ce dépôt. Références de pagination et intentions non inventées.",
   "sources": [
     {
       "repo": "djewhom/djewhom.github.io",
@@ -3278,7 +3278,7 @@
     {
       "scene": "Gohan en costume regarde le ciel où apparaît Goku ; épilogue Cell",
       "arc": "Cell",
-      "status": "capture reçue le 30/11 ; voir receptions/cell-ch418-gohan-costume-goku-ciel ; fichier à intégrer"
+      "status": "capture reçue le 30/11 ; voir receptions/cell-ch418-gohan-costume-goku-ciel ; stockage Google Drive effectué"
     },
     {
       "scene": "Mister Satan obtient l'aide des Terriens et sauve le monde avec la Genkidama",
@@ -3293,7 +3293,7 @@
     {
       "scene": "Goku quitte le tournoi avec Oob/Uub sur le Kinto-un",
       "arc": "épilogue",
-      "status": "captures du départ final reçues ; voir receptions/buu-oob-kintoun-goku-enfant et buu-derniere-page-adieu-lecteur ; fichiers à intégrer"
+      "status": "captures du départ final reçues ; voir receptions/buu-oob-kintoun-goku-enfant et buu-derniere-page-adieu-lecteur ; stockage Google Drive effectué"
     }
   ],
   "receptions": [
@@ -3311,8 +3311,31 @@
       "archive": "dragonballogy-captures-clotures.zip (livrée dans la conversation du 30/11/2026, non déposée sur GitHub)",
       "repo": null,
       "path": null,
-      "status": "capture reçue et contrôlée ; fichier à intégrer au stockage autorisé",
-      "droits": "à vérifier"
+      "status": "capture contrôlée et stockée dans la banque de travail Google Drive ; aucune nouvelle publication sur le site",
+      "droits": "à vérifier",
+      "personnages": [
+        "Dendé",
+        "Vegeta",
+        "Goku"
+      ],
+      "themes": [
+        "guérison",
+        "rédemption",
+        "évolution des relations",
+        "micro-résolution",
+        "parallèle Namek-Buu"
+      ],
+      "stockage": {
+        "support": "Google Drive",
+        "dossier": "Dragonballogy - Banque manga",
+        "chemin": "Buu/buu-dende-soigne-vegeta-en-priorite.png"
+      },
+      "usages_possibles": [
+        "Clôtures narratives",
+        "Lecture fluide et émotionnelle",
+        "Évolution de Vegeta",
+        "Rappels et parallèles entre arcs"
+      ]
     },
     {
       "id": "buu-ch518-tableau-personnages-dix-ans-plus-tard",
@@ -3328,8 +3351,29 @@
       "archive": "dragonballogy-captures-clotures.zip (livrée dans la conversation du 30/11/2026, non déposée sur GitHub)",
       "repo": null,
       "path": null,
-      "status": "capture reçue et contrôlée ; fichier à intégrer au stockage autorisé",
-      "droits": "à vérifier"
+      "status": "capture contrôlée et stockée dans la banque de travail Google Drive ; aucune nouvelle publication sur le site",
+      "droits": "à vérifier",
+      "personnages": [
+        "Goku",
+        "Vegeta",
+        "Gohan",
+        "Mister Buu"
+      ],
+      "themes": [
+        "ellipse",
+        "épilogue",
+        "bilan",
+        "destin des personnages"
+      ],
+      "stockage": {
+        "support": "Google Drive",
+        "dossier": "Dragonballogy - Banque manga",
+        "chemin": "Buu/buu-ch518-tableau-personnages-dix-ans-plus-tard.png"
+      },
+      "usages_possibles": [
+        "Clôtures narratives",
+        "Lecture fluide et émotionnelle"
+      ]
     },
     {
       "id": "buu-oob-kintoun-goku-enfant",
@@ -3345,8 +3389,29 @@
       "archive": "dragonballogy-captures-clotures.zip (livrée dans la conversation du 30/11/2026, non déposée sur GitHub)",
       "repo": null,
       "path": null,
-      "status": "capture reçue et contrôlée ; fichier à intégrer au stockage autorisé",
-      "droits": "à vérifier"
+      "status": "capture contrôlée et stockée dans la banque de travail Google Drive ; aucune nouvelle publication sur le site",
+      "droits": "à vérifier",
+      "personnages": [
+        "Oob",
+        "Uub",
+        "Goku"
+      ],
+      "themes": [
+        "Kinto-un",
+        "transmission",
+        "enfance",
+        "boucle narrative",
+        "fin du manga"
+      ],
+      "stockage": {
+        "support": "Google Drive",
+        "dossier": "Dragonballogy - Banque manga",
+        "chemin": "Buu/buu-oob-kintoun-goku-enfant.png"
+      },
+      "usages_possibles": [
+        "Clôtures narratives",
+        "Lecture fluide et émotionnelle"
+      ]
     },
     {
       "id": "buu-derniere-page-adieu-lecteur",
@@ -3362,8 +3427,27 @@
       "archive": "dragonballogy-captures-clotures.zip (livrée dans la conversation du 30/11/2026, non déposée sur GitHub)",
       "repo": null,
       "path": null,
-      "status": "capture reçue et contrôlée ; fichier à intégrer au stockage autorisé",
-      "droits": "à vérifier"
+      "status": "capture contrôlée et stockée dans la banque de travail Google Drive ; aucune nouvelle publication sur le site",
+      "droits": "à vérifier",
+      "personnages": [
+        "Goku",
+        "Oob"
+      ],
+      "themes": [
+        "adieu au lecteur",
+        "clôture",
+        "fin ouverte",
+        "narrateur"
+      ],
+      "stockage": {
+        "support": "Google Drive",
+        "dossier": "Dragonballogy - Banque manga",
+        "chemin": "Buu/buu-derniere-page-adieu-lecteur.png"
+      },
+      "usages_possibles": [
+        "Clôtures narratives",
+        "Lecture fluide et émotionnelle"
+      ]
     },
     {
       "id": "buu-retrouvailles-palais-tout-puissant",
@@ -3379,8 +3463,28 @@
       "archive": "dragonballogy-captures-clotures.zip (livrée dans la conversation du 30/11/2026, non déposée sur GitHub)",
       "repo": null,
       "path": null,
-      "status": "capture reçue et contrôlée ; fichier à intégrer au stockage autorisé",
-      "droits": "à vérifier"
+      "status": "capture contrôlée et stockée dans la banque de travail Google Drive ; aucune nouvelle publication sur le site",
+      "droits": "à vérifier",
+      "personnages": [
+        "Goku",
+        "Vegeta",
+        "Dendé",
+        "amis"
+      ],
+      "themes": [
+        "retrouvailles",
+        "clôture",
+        "soulagement collectif"
+      ],
+      "stockage": {
+        "support": "Google Drive",
+        "dossier": "Dragonballogy - Banque manga",
+        "chemin": "Buu/buu-retrouvailles-palais-tout-puissant.png"
+      },
+      "usages_possibles": [
+        "Clôtures narratives",
+        "Lecture fluide et émotionnelle"
+      ]
     },
     {
       "id": "buu-satan-mister-buu-retrouvailles",
@@ -3396,8 +3500,28 @@
       "archive": "dragonballogy-captures-clotures.zip (livrée dans la conversation du 30/11/2026, non déposée sur GitHub)",
       "repo": null,
       "path": null,
-      "status": "capture reçue et contrôlée ; fichier à intégrer au stockage autorisé",
-      "droits": "à vérifier"
+      "status": "capture contrôlée et stockée dans la banque de travail Google Drive ; aucune nouvelle publication sur le site",
+      "droits": "à vérifier",
+      "personnages": [
+        "Mister Satan",
+        "Mister Buu",
+        "Boo"
+      ],
+      "themes": [
+        "réhabilitation",
+        "amitié",
+        "clôture",
+        "acceptation"
+      ],
+      "stockage": {
+        "support": "Google Drive",
+        "dossier": "Dragonballogy - Banque manga",
+        "chemin": "Buu/buu-satan-mister-buu-retrouvailles.png"
+      },
+      "usages_possibles": [
+        "Clôtures narratives",
+        "Lecture fluide et émotionnelle"
+      ]
     },
     {
       "id": "buu-portraits-amis-01",
@@ -3413,8 +3537,30 @@
       "archive": "dragonballogy-captures-clotures.zip (livrée dans la conversation du 30/11/2026, non déposée sur GitHub)",
       "repo": null,
       "path": null,
-      "status": "capture reçue et contrôlée ; fichier à intégrer au stockage autorisé",
-      "droits": "à vérifier"
+      "status": "capture contrôlée et stockée dans la banque de travail Google Drive ; aucune nouvelle publication sur le site",
+      "droits": "à vérifier",
+      "personnages": [
+        "Piccolo",
+        "Gohan",
+        "Goten",
+        "Trunks",
+        "Bulma"
+      ],
+      "themes": [
+        "portraits",
+        "mosaïque",
+        "clôture émotionnelle",
+        "langage graphique"
+      ],
+      "stockage": {
+        "support": "Google Drive",
+        "dossier": "Dragonballogy - Banque manga",
+        "chemin": "Buu/buu-portraits-amis-01.png"
+      },
+      "usages_possibles": [
+        "Clôtures narratives",
+        "Lecture fluide et émotionnelle"
+      ]
     },
     {
       "id": "buu-portraits-amis-02",
@@ -3430,8 +3576,30 @@
       "archive": "dragonballogy-captures-clotures.zip (livrée dans la conversation du 30/11/2026, non déposée sur GitHub)",
       "repo": null,
       "path": null,
-      "status": "capture reçue et contrôlée ; fichier à intégrer au stockage autorisé",
-      "droits": "à vérifier"
+      "status": "capture contrôlée et stockée dans la banque de travail Google Drive ; aucune nouvelle publication sur le site",
+      "droits": "à vérifier",
+      "personnages": [
+        "Vegeta",
+        "Goku",
+        "Yamcha",
+        "Tenshinhan",
+        "Chaozu"
+      ],
+      "themes": [
+        "portraits",
+        "mosaïque",
+        "clôture émotionnelle",
+        "langage graphique"
+      ],
+      "stockage": {
+        "support": "Google Drive",
+        "dossier": "Dragonballogy - Banque manga",
+        "chemin": "Buu/buu-portraits-amis-02.png"
+      },
+      "usages_possibles": [
+        "Clôtures narratives",
+        "Lecture fluide et émotionnelle"
+      ]
     },
     {
       "id": "buu-epilogue-satan-reputation-dix-ans",
@@ -3447,8 +3615,28 @@
       "archive": "dragonballogy-captures-clotures.zip (livrée dans la conversation du 30/11/2026, non déposée sur GitHub)",
       "repo": null,
       "path": null,
-      "status": "capture reçue et contrôlée ; fichier à intégrer au stockage autorisé",
-      "droits": "à vérifier"
+      "status": "capture contrôlée et stockée dans la banque de travail Google Drive ; aucune nouvelle publication sur le site",
+      "droits": "à vérifier",
+      "personnages": [
+        "Mister Satan",
+        "Mister Buu",
+        "Bulma"
+      ],
+      "themes": [
+        "ellipse",
+        "réputation",
+        "sauveur de la Terre",
+        "rappel narratif"
+      ],
+      "stockage": {
+        "support": "Google Drive",
+        "dossier": "Dragonballogy - Banque manga",
+        "chemin": "Buu/buu-epilogue-satan-reputation-dix-ans.png"
+      },
+      "usages_possibles": [
+        "Clôtures narratives",
+        "Lecture fluide et émotionnelle"
+      ]
     },
     {
       "id": "cell-ch418-gohan-costume-goku-ciel",
@@ -3464,9 +3652,32 @@
       "archive": "dragonballogy-captures-clotures.zip (livrée dans la conversation du 30/11/2026, non déposée sur GitHub)",
       "repo": null,
       "path": null,
-      "status": "capture reçue et contrôlée ; fichier à intégrer au stockage autorisé",
+      "status": "capture contrôlée et stockée dans la banque de travail Google Drive ; aucune nouvelle publication sur le site",
       "droits": "à vérifier",
-      "note_reference": "déduit de la mention du chapitre 419 à suivre"
+      "note_reference": "déduit de la mention du chapitre 419 à suivre",
+      "personnages": [
+        "Gohan",
+        "Goku",
+        "Krilin",
+        "Yamcha",
+        "Trunks"
+      ],
+      "themes": [
+        "transmission",
+        "adieu",
+        "surimpression",
+        "clôture émotionnelle",
+        "langage graphique"
+      ],
+      "stockage": {
+        "support": "Google Drive",
+        "dossier": "Dragonballogy - Banque manga",
+        "chemin": "Cell/cell-ch418-gohan-costume-goku-ciel.png"
+      },
+      "usages_possibles": [
+        "Clôtures narratives",
+        "Lecture fluide et émotionnelle"
+      ]
     },
     {
       "id": "cell-trunks-paix-futur-bulma",
@@ -3482,8 +3693,59 @@
       "archive": "dragonballogy-captures-clotures.zip (livrée dans la conversation du 30/11/2026, non déposée sur GitHub)",
       "repo": null,
       "path": null,
-      "status": "capture reçue et contrôlée ; fichier à intégrer au stockage autorisé",
-      "droits": "à vérifier"
+      "status": "capture contrôlée et stockée dans la banque de travail Google Drive ; aucune nouvelle publication sur le site",
+      "droits": "à vérifier",
+      "personnages": [
+        "Trunks",
+        "Bulma"
+      ],
+      "themes": [
+        "futur",
+        "paix",
+        "résolution individuelle",
+        "clôture"
+      ],
+      "stockage": {
+        "support": "Google Drive",
+        "dossier": "Dragonballogy - Banque manga",
+        "chemin": "Cell/cell-trunks-paix-futur-bulma.png"
+      },
+      "usages_possibles": [
+        "Clôtures narratives",
+        "Lecture fluide et émotionnelle"
+      ]
+    }
+  ],
+  "paralleles": [
+    {
+      "id": "dende-vegeta-namek-buu",
+      "titre": "Dendé et Vegeta : du refus de guérir à l'acceptation",
+      "scenes": [
+        {
+          "arc": "Namek",
+          "scene": "Vegeta demande à Dendé de le guérir après la blessure volontaire pour bénéficier d'un Zenkai ; Dendé refuse d'abord.",
+          "status": "capture exacte à fournir ou retrouver"
+        },
+        {
+          "arc": "Buu",
+          "capture_id": "buu-dende-soigne-vegeta-en-priorite",
+          "status": "stockée"
+        }
+      ],
+      "observation": "Mihawkis relève le contraste entre le refus initial et l'acceptation immédiate de Dendé lorsque Goku lui demande de soigner Vegeta en premier. Micro-résolution possible de l'évolution des relations entre personnages.",
+      "nature": "lecture narrative ; ne pas affirmer un rappel intentionnel de Toriyama sans preuve",
+      "themes": [
+        "évolution de Vegeta",
+        "rédemption",
+        "guérison",
+        "rappels entre arcs",
+        "micro-résolution"
+      ],
+      "usages_possibles": [
+        "Clôtures narratives",
+        "Lecture fluide et émotionnelle",
+        "Évolution de Vegeta"
+      ]
     }
   ]
 }
