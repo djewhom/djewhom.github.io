@@ -3116,10 +3116,15 @@
     {
       "repo": "djewhom/djewhom.github.io",
       "path": "Article-Lecture-Fluide/db compréhension/file-6psZaiVG3hnk8UMYtLSCh7.png",
-      "scene": null,
-      "status": "à identifier visuellement",
+      "scene": "Le vaisseau de Freezer et du roi Cold approche de la Terre",
+      "status": "contrôlé visuellement le 30/11/2026",
       "type": "capture originale",
-      "droits": "à vérifier"
+      "droits": "à vérifier",
+      "id": "le-vaisseau-de-freezer-et-du-roi-cold-approche-de-la-terre",
+      "tome": null,
+      "chapitre": null,
+      "page": null,
+      "edition": null
     },
     {
       "repo": "djewhom/djewhom.github.io",
@@ -3148,18 +3153,28 @@
     {
       "repo": "djewhom/djewhom.github.io",
       "path": "Article-Lecture-Fluide/db compréhension/file-ECCCx1SpqUC76yU5oSjLn2.png",
-      "scene": null,
-      "status": "à identifier visuellement",
+      "scene": "Raditz détecte une force et s'envole vers Piccolo",
+      "status": "contrôlé visuellement le 30/11/2026",
       "type": "capture originale",
-      "droits": "à vérifier"
+      "droits": "à vérifier",
+      "id": "raditz-detecte-une-force-et-s-envole-vers-piccolo",
+      "tome": null,
+      "chapitre": null,
+      "page": null,
+      "edition": null
     },
     {
       "repo": "djewhom/djewhom.github.io",
       "path": "Article-Lecture-Fluide/db compréhension/file-GZXCT4wk5WvBx95mBmX57B.png",
-      "scene": null,
-      "status": "à identifier visuellement",
+      "scene": "Fin Cell : Vegeta reconnaît sa défaite face à Goku et Gohan, renonce au combat",
+      "status": "contrôlé visuellement le 30/11/2026",
       "type": "capture originale",
-      "droits": "à vérifier"
+      "droits": "à vérifier",
+      "id": "fin-cell-vegeta-reconnait-sa-defaite-face-a-goku-et-gohan-renonce-au-combat",
+      "tome": null,
+      "chapitre": null,
+      "page": null,
+      "edition": null
     },
     {
       "repo": "djewhom/djewhom.github.io",
@@ -3172,10 +3187,15 @@
     {
       "repo": "djewhom/djewhom.github.io",
       "path": "Article-Lecture-Fluide/db compréhension/file-Pacj5PF9M4EFqtUUBQnZEq.png",
-      "scene": null,
-      "status": "à identifier visuellement",
+      "scene": "Freezer exprime ses craintes face à la montée en puissance des Saiyans",
+      "status": "contrôlé visuellement le 30/11/2026",
       "type": "capture originale",
-      "droits": "à vérifier"
+      "droits": "à vérifier",
+      "id": "freezer-exprime-ses-craintes-face-a-la-montee-en-puissance-des-saiyans",
+      "tome": null,
+      "chapitre": null,
+      "page": null,
+      "edition": null
     },
     {
       "repo": "djewhom/djewhom.github.io",
@@ -3188,10 +3208,15 @@
     {
       "repo": "djewhom/djewhom.github.io",
       "path": "Article-Lecture-Fluide/db compréhension/file-SgPEQKYYrFCNZh5Xw9AsG6.png",
-      "scene": null,
-      "status": "à identifier visuellement",
+      "scene": "Vegeta revient grièvement blessé et est placé en cuve de régénération",
+      "status": "contrôlé visuellement le 30/11/2026",
       "type": "capture originale",
-      "droits": "à vérifier"
+      "droits": "à vérifier",
+      "id": "vegeta-revient-grievement-blesse-et-est-place-en-cuve-de-regeneration",
+      "tome": null,
+      "chapitre": null,
+      "page": null,
+      "edition": null
     },
     {
       "repo": "djewhom/djewhom.github.io",
@@ -3212,18 +3237,28 @@
     {
       "repo": "djewhom/djewhom.github.io",
       "path": "Article-Lecture-Fluide/db compréhension/file-XRtWw2cxhrRSdfKa5FPhZa.png",
-      "scene": null,
-      "status": "à identifier visuellement",
+      "scene": "Vaisseau dans l'espace et planète Freezer numéro 79",
+      "status": "contrôlé visuellement le 30/11/2026",
       "type": "capture originale",
-      "droits": "à vérifier"
+      "droits": "à vérifier",
+      "id": "vaisseau-dans-l-espace-et-planete-freezer-numero-79",
+      "tome": null,
+      "chapitre": null,
+      "page": null,
+      "edition": null
     },
     {
       "repo": "djewhom/djewhom.github.io",
       "path": "Article-Lecture-Fluide/db compréhension/file-YPBHc8jXTwg3xDLmELz3JT.png",
-      "scene": null,
-      "status": "à identifier visuellement",
+      "scene": "Vegeta rencontre Kiwi après sa guérison et annonce son projet de partir sur Namek",
+      "status": "contrôlé visuellement le 30/11/2026",
       "type": "capture originale",
-      "droits": "à vérifier"
+      "droits": "à vérifier",
+      "id": "vegeta-rencontre-kiwi-apres-sa-guerison-et-annonce-son-projet-de-partir-sur-namek",
+      "tome": null,
+      "chapitre": null,
+      "page": null,
+      "edition": null
     },
     {
       "repo": "djewhom/djewhom.github.io",
@@ -3238,32 +3273,27 @@
     {
       "scene": "Récapitulatif type Polaroïd par Muten Roshi : Goku a grandi, remporté le tournoi et épousé Chichi",
       "arc": "23e tournoi / ouverture Saiyans",
-      "status": "non retrouvé avec certitude ; texte dans Lecture fluide, lf-01 différent ; réserve originale à vérifier"
+      "status": "non retrouvé avec certitude ; texte dans Lecture fluide, lf-01 différent ; réserve originale à vérifier ; sept originaux de plus de 1 Mo restent non inspectés"
     },
     {
       "scene": "Gohan en costume regarde le ciel où apparaît Goku ; épilogue Cell",
       "arc": "Cell",
-      "status": "non retrouvé exactement ; ex3_shenron_final_equipe est une autre scène"
-    },
-    {
-      "scene": "Vegeta annonce qu'il ne se battra plus jamais",
-      "arc": "fin Cell / transition Buu",
-      "status": "non retrouvé dans les images identifiées"
+      "status": "non retrouvé exactement ; ex3_shenron_final_equipe est une autre scène ; sept originaux de plus de 1 Mo restent non inspectés"
     },
     {
       "scene": "Mister Satan obtient l'aide des Terriens et sauve le monde avec la Genkidama",
       "arc": "Buu",
-      "status": "non retrouvé exactement ; lf-22 montre l'appel de Vegeta"
+      "status": "non retrouvé exactement ; lf-22 montre l'appel de Vegeta ; sept originaux de plus de 1 Mo restent non inspectés"
     },
     {
       "scene": "Mister Satan et Mister Buu gentil après la défaite de Kid Buu",
       "arc": "Buu",
-      "status": "non retrouvé exactement ; 01-satan-buu-bee est une illustration et non l'épilogue"
+      "status": "non retrouvé exactement ; 01-satan-buu-bee est une illustration et non l'épilogue ; sept originaux de plus de 1 Mo restent non inspectés"
     },
     {
       "scene": "Goku quitte le tournoi avec Oob/Uub sur le Kinto-un",
       "arc": "épilogue",
-      "status": "non retrouvé dans le périmètre inspecté"
+      "status": "non retrouvé dans le périmètre inspecté ; sept originaux de plus de 1 Mo restent non inspectés"
     }
   ]
 }
