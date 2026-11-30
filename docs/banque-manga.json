@@ -3094,6 +3094,31 @@
       "page": null,
       "edition": null,
       "droits": "à vérifier"
+    },
+    {
+      "id": "saiyans-vegeta-garrick-cannon",
+      "arc": "Saiyans",
+      "scene": "Vegeta charge son attaque contre Goku et menace de réduire la Terre en cendres.",
+      "personnages": [
+        "Vegeta",
+        "Goku"
+      ],
+      "themes": [
+        "Garrick Cannon",
+        "Galick Gun",
+        "techniques délaissées"
+      ],
+      "repo": "djewhom/djewhom.github.io",
+      "path": "Article-Lecture-Fluide/images/saiyans-vegeta-garrick-cannon.jpg",
+      "article": "Article-Lecture-Fluide/index.html",
+      "original": "djewhom/La-vraie-fin-de-DB/index.html (image JPEG intégrée)",
+      "type": "manga",
+      "tome": null,
+      "chapitre": null,
+      "page": null,
+      "edition": null,
+      "status": "contrôlé visuellement ; extrait déjà publié réutilisé",
+      "droits": "à vérifier"
     }
   ],
   "reserve": [
@@ -3273,7 +3298,7 @@
     {
       "scene": "Récapitulatif type Polaroïd par Muten Roshi : Goku a grandi, remporté le tournoi et épousé Chichi",
       "arc": "23e tournoi / ouverture Saiyans",
-      "status": "non retrouvé avec certitude ; texte dans Lecture fluide, lf-01 différent ; réserve originale à vérifier ; sept originaux de plus de 1 Mo restent non inspectés"
+      "status": "mosaïque récapitulative retrouvée : saiyans-kame-sennin-polaroid-recapitulatif ; texte précis victoire/mariage non visible sur cette capture, à vérifier séparément"
     },
     {
       "scene": "Gohan en costume regarde le ciel où apparaît Goku ; épilogue Cell",
@@ -3294,6 +3319,22 @@
       "scene": "Goku quitte le tournoi avec Oob/Uub sur le Kinto-un",
       "arc": "épilogue",
       "status": "captures du départ final reçues ; voir receptions/buu-oob-kintoun-goku-enfant et buu-derniere-page-adieu-lecteur ; stockage Google Drive effectué"
+    },
+    {
+      "scene": "Planche illustrant Makankōsappō",
+      "status": "à retrouver pour la section techniques de l’article recentré ; vérifier le réemploi dans le manga original"
+    },
+    {
+      "scene": "Planche illustrant Big Bang Attack",
+      "status": "à retrouver pour la section techniques de l’article recentré ; vérifier le réemploi dans le manga original"
+    },
+    {
+      "scene": "Planche illustrant Final Flash",
+      "status": "à retrouver pour la section techniques de l’article recentré ; vérifier le réemploi dans le manga original"
+    },
+    {
+      "scene": "Planche illustrant Kaioken",
+      "status": "à retrouver pour la section techniques de l’article recentré ; vérifier le réemploi dans le manga original"
     }
   ],
   "receptions": [
@@ -3875,6 +3916,44 @@
         "Rappels et parallèles entre arcs",
         "Zenkai"
       ]
+    },
+    {
+      "id": "saiyans-kame-sennin-polaroid-recapitulatif",
+      "arc": "Saiyans",
+      "scene": "Kamé Sennin récapitule les aventures antérieures de Goku en mosaïque de photographies souvenirs ; la capture ne montre pas explicitement le mariage ni la victoire au tournoi.",
+      "personnages": [
+        "Kamé Sennin",
+        "Goku",
+        "Bulma",
+        "Krilin",
+        "Yamcha",
+        "Tenshinhan",
+        "Chaozu",
+        "Yajirobé",
+        "Karin"
+      ],
+      "themes": [
+        "récapitulatif",
+        "Polaroïd",
+        "clôture émotionnelle",
+        "transition entre arcs",
+        "lecture fluide"
+      ],
+      "original": "image(20261130-100916).png",
+      "stockage": {
+        "support": "Google Drive",
+        "dossier": "Dragonballogy - Banque manga",
+        "chemin": "Saiyans/saiyans-kame-sennin-polaroid-recapitulatif.png"
+      },
+      "repo": "djewhom/djewhom.github.io",
+      "path": "Article-Lecture-Fluide/images/saiyans-kame-sennin-polaroid-recapitulatif.png",
+      "article": "Article-Lecture-Fluide/index.html",
+      "tome": null,
+      "chapitre": null,
+      "page": null,
+      "edition": null,
+      "status": "capture retrouvée et contrôlée visuellement ; stockée sur Drive et intégrée à l’article",
+      "droits": "à vérifier"
     }
   ],
   "paralleles": [

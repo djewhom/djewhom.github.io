@@ -186,6 +186,20 @@
       "statut": "proposition à affiner avec Mihawkis",
       "limites": "Exemples de travail : portraits, retrouvailles, Gohan en costume, départ d’Oob. Ne pas confondre avec un terme définitivement validé.",
       "exemples": []
+    },
+    {
+      "id": "changement-ampleur-nature",
+      "terme": "Changement d’ampleur / changement de nature",
+      "alias": [
+        "changement d’échelle",
+        "changement des règles",
+        "renouvellement narratif"
+      ],
+      "definition": "Distinction de travail : une extension quantitative ou spatiale peut conserver les règles d’un mécanisme ; une modification de ses modalités de fonctionnement change sa nature.",
+      "source": "https://dragonballogy.com/Article-Lecture-Fluide/#genkidama",
+      "statut": "distinction formulée par Mihawkis, à approfondir",
+      "limites": "Exemple Genkidama : Saiyans à Namek, extension d’ampleur ; contre Buu, changement de nature selon la lecture proposée. Vérifier les définitions exactes du manga et des guides avant d’ériger cette lecture en démonstration complète. Shin Genkidama est une analogie, non une appellation officielle.",
+      "exemples": []
     }
   ]
 }
