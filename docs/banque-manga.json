@@ -4022,6 +4022,60 @@
         "Épilogue du Shin Kikōhō",
         "Rôle narratif de Tenshinhan"
       ]
+    },
+    {
+      "id": "namek-goku-super-saiyan-aura-eclair-blanc",
+      "arc": "Namek",
+      "type": "capture anime, pas une planche manga",
+      "scene": "Goku Super Saiyan, vêtements déchirés, cri et lumière blanche intense ; variante.",
+      "personnages": [
+        "Goku"
+      ],
+      "themes": [
+        "Super Saiyan",
+        "Namek",
+        "apothéose",
+        "illustration",
+        "aura"
+      ],
+      "original": "image(20261130-120420).png",
+      "stockage": {
+        "support": "Google Drive",
+        "dossier": "Dragonballogy - Banque manga",
+        "chemin": "Hors manga (Daizenshuu, interviews, guides)/Anime/namek-goku-super-saiyan-aura-eclair-blanc.png"
+      },
+      "repo": null,
+      "path": null,
+      "episode": null,
+      "droits": "à vérifier",
+      "status": "stockée ; emplacement éditorial à préciser"
+    },
+    {
+      "id": "namek-goku-super-saiyan-aura-doree",
+      "arc": "Namek",
+      "type": "capture anime, pas une planche manga",
+      "scene": "Goku Super Saiyan, vêtements déchirés, cri et aura dorée ; choix proposé pour le grand visuel Namek à droite.",
+      "personnages": [
+        "Goku"
+      ],
+      "themes": [
+        "Super Saiyan",
+        "Namek",
+        "apothéose",
+        "illustration",
+        "aura"
+      ],
+      "original": "image(20261130-120431).png",
+      "stockage": {
+        "support": "Google Drive",
+        "dossier": "Dragonballogy - Banque manga",
+        "chemin": "Hors manga (Daizenshuu, interviews, guides)/Anime/namek-goku-super-saiyan-aura-doree.png"
+      },
+      "repo": null,
+      "path": null,
+      "episode": null,
+      "droits": "à vérifier",
+      "status": "stockée ; emplacement éditorial à préciser"
     }
   ],
   "paralleles": [
@@ -4088,6 +4142,16 @@
       ],
       "statut": "à intégrer plus tard, sur instruction de Mihawkis",
       "observation": "Rapprocher le rôle ponctuel de Tenshinhan dans l’arc Buu du dossier Shin Kikōhō ; ne pas qualifier automatiquement ce passage de boost magique."
+    },
+    {
+      "titre": "Visuel Namek dominant",
+      "article_pressenti": "Dragon Ball : trois fins réussies et une quatrième avortée ?",
+      "captures": [
+        "namek-goku-super-saiyan-aura-eclair-blanc",
+        "namek-goku-super-saiyan-aura-doree"
+      ],
+      "consigne": "Namek à droite, plus grand que les autres ; privilégier la seconde capture, aura dorée, première en variante.",
+      "statut": "emplacement exact à confirmer ; aucun article modifié"
     }
   ]
 }
