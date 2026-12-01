@@ -113,6 +113,8 @@ ChatGPT produit l'image → Dje la dépose dans le dépôt → Claude l'intègre
 
 ## 5. Chantiers en attente
 
+- **Article Butta / commando Ginyu** (01/12, idée éditoriale de Mihawkis à développer) : valoriser la qualité exceptionnelle de l’introduction du commando, en particulier le diptyque Butta–Ghourd lors de la récupération des Dragon Balls et les réactions de sidération des protagonistes. Montrer comment la mise en scène, les capacités singulières et le regard des héros communiquent la menace avant l’analyse du nerf magique. À développer dans la section 02, à proximité des planches existantes ; formulation de Mihawkis à recueillir, ne pas présenter cette appréciation comme un fait objectif.
+
 - **Article 14 — « Dragon Ball : faut-il vraiment tout relier entre les arcs ? »** (01/12, texte développé, illustrations à compléter) :
   - [ ] Kaioken : retrouver les planches de Goku face à Vegeta (×2, ×3, ×4) et face à Freezer (×10, ×20) ; intégrer une comparaison visuelle fidèle au manga.
   - [ ] Zenkai : réunir les évocations successives et cas significatifs de gains après guérison dans les arcs Saiyan/Namek. Deux planches sont déjà intégrées (narration durant le voyage de Goku et demande de Vegeta à Krilin) ; ne pas les rechercher à nouveau inutilement.
@@ -227,3 +229,5 @@ Format : `JJ/MM — IA — ce qui a été fait (fichiers principaux)`. Ajouter e
 - 30/11 — Claude — Article 12 (`La-vraie-fin-de-DB`, branche `preview-corrections-article-12`, commit 08ca811, NON fusionnée dans main) : refonte autour de la problématique « pourquoi trois fins fonctionnent et pas Namek ». Fait dans le code : fin de Cell en 4 planches (refus de ressusciter) + ch. 418 + Vegeta + Trunks/Bulma ; fin de Buu (palais, Satan/Buu, 2 mosaïques, réputation de Satan, tableau dix ans, Oob/Kinto-un, dernière page) avec fonction narrative ; parallèle Dendé–Vegeta (4 captures Namek + capture Buu) ; sections Namek réécrites (indices ≠ preuves, envisagée/préparée/décidée) ; correction « Yamcha face à Nappa » ; balises og:title/description. Vignette validée intacte. NON fait : planches de Namek absentes du Drive (désespoir et fuite de Goku, capsules Ginyu, survie, paroles de Kaïô, Vegeta) → 6 cadres rouges « Planche à intégrer » dans l'aperçu. Menu/accueil/sitemap toujours à l'ancien titre. Droits des planches à vérifier.
 
 - 01/12 — ChatGPT — Article 14 : économie narrative du Polaroïd de Kamé Sennin (ee12e12), développement Kaioken/Zenkai et réactivation chez Cell (16a8514), comparatif des multiplicateurs et réemploi d’une planche du Zenkai. Article 12 : carte 03 actualisée (70f7766) ; direction artistique du dossier (2abe14c, dépôt séparé). Suivi systématique des manques inscrit dans les règles et chantiers ; illustrations complémentaires et contrôle du rendu restent ouverts.
+
+- 01/12 — ChatGPT — Idée de Mihawkis sur la sidération produite par l’introduction de Butta et Ghourd consignée dans les chantiers ; article non modifié.
