@@ -32,6 +32,7 @@ Propriétaire et décideur : **Dje** (djewhom). Les IA proposent, Dje tranche.
 - **Ton des articles** : on s'adresse au lecteur avec **« vous »**. Argumenter à partir des planches du manga (preuves primaires), distinguer preuve et ressenti.
 - **Palette** (définie dans `assets/site-nav.js`) : bleu nuit `#0a1f4d`, bleu `#12357a`, orange `#f5821f`, or `#ffc531`, rouge `#d7261e`. Titres en Oswald.
 - **Langue** : français (un sélecteur de traduction existe pour les autres langues).
+- **Équilibre éditorial — admiration et recul critique (Mihawkis, 01/12)** : la passion pour Dragon Ball doit être perceptible par un lecteur qui ne connaît pas les discussions Discord d'origine. Le recul critique signifie prendre de la hauteur, non dénigrer l'œuvre ; les retcons et ajustements narratifs ne sont pas des défauts par principe. Montrer aussi les coups de génie de Toriyama, avec les planches et une analyse de leur efficacité, sans compliments forcés ni minimisation des limites. L'admiration et l'exigence analytique se complètent. Privilégier des illustrations pertinentes, le langage graphique, l'économie narrative, et surtout le rythme du récit.
 
 ---
 
@@ -112,6 +113,12 @@ Mais Dje peut aussi passer par une seule IA pour tout : dans ce cas, **l'autre I
 ChatGPT produit l'image → Dje la dépose dans le dépôt → Claude l'intègre et vérifie l'affichage (ordinateur + mobile).
 
 ## 5. Chantiers en attente
+
+- **Rééquilibrage éditorial du corpus avant promotion (Mihawkis, 01/12)** — orientation à concrétiser progressivement, pas de réécriture automatique :
+  - [ ] Préparer les quatre grandes rétrospectives chronologiques : Dragon Ball (origines jusqu'au 23e tournoi), Saiyans–Namek, Cyborgs–Cell, Buu. Mettre en valeur les réussites, les moments iconiques et la construction du récit ; intégrer les renvois vers les études thématiques sans répéter leurs démonstrations. Découpage et architecture à valider.
+  - [ ] Concevoir des articles d'admiration argumentée : pourquoi Dragon Ball reste le manga préféré de Mihawkis (point de vue personnel), pourquoi il touche plusieurs générations (hypothèses à documenter), pourquoi le rythme de Toriyama est exemplaire, comment la concision et le langage graphique produisent des moments iconiques. Titres et périmètres à définir avec Mihawkis ; ne pas affirmer l'exclusivité transgénérationnelle sans preuve.
+  - [ ] Projet distinct sur le commando Ginyu : analyser son arrivée spectaculaire (Butta, Ghourd, réactions des protagonistes, singularité des capacités), puis le sentiment de déception relative lors du dénouement à l'arrivée de Goku. Ne pas diluer l'étude spécifique du nerf de Butta.
+  - [ ] Relire le corpus dans son ensemble : équilibre admiration / analyse critique, harmonie graphique, illustrations explicatives, cohérence des renvois et visibilité des grands dossiers. Conserver les analyses critiques et leur nuance. Promotion active à l'initiative de Mihawkis, une fois le niveau de finition jugé satisfaisant ; ne pas mettre le site hors ligne.
 
 - **Article Butta / commando Ginyu** (01/12, idée éditoriale de Mihawkis à développer) : valoriser la qualité exceptionnelle de l’introduction du commando, en particulier le diptyque Butta–Ghourd lors de la récupération des Dragon Balls et les réactions de sidération des protagonistes. Montrer comment la mise en scène, les capacités singulières et le regard des héros communiquent la menace avant l’analyse du nerf magique. À développer dans la section 02, à proximité des planches existantes ; formulation de Mihawkis à recueillir, ne pas présenter cette appréciation comme un fait objectif.
 
@@ -231,3 +238,5 @@ Format : `JJ/MM — IA — ce qui a été fait (fichiers principaux)`. Ajouter e
 - 01/12 — ChatGPT — Article 14 : économie narrative du Polaroïd de Kamé Sennin (ee12e12), développement Kaioken/Zenkai et réactivation chez Cell (16a8514), comparatif des multiplicateurs et réemploi d’une planche du Zenkai. Article 12 : carte 03 actualisée (70f7766) ; direction artistique du dossier (2abe14c, dépôt séparé). Suivi systématique des manques inscrit dans les règles et chantiers ; illustrations complémentaires et contrôle du rendu restent ouverts.
 
 - 01/12 — ChatGPT — Idée de Mihawkis sur la sidération produite par l’introduction de Butta et Ghourd consignée dans les chantiers ; article non modifié.
+
+- 01/12 — ChatGPT — Orientation éditoriale de Mihawkis consignée : rééquilibrer le corpus en rendant visible son admiration pour Dragon Ball, analyser le rythme, les coups de génie graphiques et la portée transgénérationnelle ; projets de rétrospectives et d'article sur le commando Ginyu inscrits aux chantiers. Aucune page publique modifiée.
