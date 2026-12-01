@@ -3333,8 +3333,24 @@
       "status": "à retrouver pour la section techniques de l’article recentré ; vérifier le réemploi dans le manga original"
     },
     {
-      "scene": "Planche illustrant Kaioken",
-      "status": "à retrouver pour la section techniques de l’article recentré ; vérifier le réemploi dans le manga original"
+      "scene": "Kaioken de Goku face à Vegeta (×2, ×3, ×4)",
+      "status": "planches exactes à retrouver et vérifier ; comparatif textuel déjà intégré à Article-Lecture-Fluide",
+      "arc": "Saiyans"
+    },
+    {
+      "scene": "Kaioken de Goku face à Freezer (×10, ×20)",
+      "arc": "Namek",
+      "status": "planches exactes à retrouver et vérifier ; comparatif textuel déjà intégré à Article-Lecture-Fluide"
+    },
+    {
+      "scene": "Évocations successives et gains de puissance des Saiyans après guérison (Zenkai)",
+      "arc": "Saiyans / Namek",
+      "status": "compléter les cas et les dialogues ; deux extraits déjà intégrés dans Article-Lecture-Fluide : narration entraînement de Goku et demande de Vegeta à Krilin (lf-11.webp)"
+    },
+    {
+      "scene": "Cell explique son gain de puissance après régénération par ses cellules saiyannes",
+      "arc": "Cell",
+      "status": "planche exacte à retrouver ; chapitre et VO à vérifier ; analyse du rappel déjà intégrée dans Article-Lecture-Fluide"
     }
   ],
   "receptions": [
