@@ -114,6 +114,8 @@ ChatGPT produit l'image → Dje la dépose dans le dépôt → Claude l'intègre
 
 ## 5. Chantiers en attente
 
+- **Catégorie « Distinguer DB de DBZ » — Les entraînements** (01/12, sujet proposé par Mihawkis) : préparer une étude comparative de la place, de la représentation et de la fonction narrative des entraînements dans les deux grandes périodes du manga original. Corpus de planches, problématique précise et thèse à définir avec Mihawkis. Ne pas préjuger de la conclusion ni publier à ce stade.
+
 - **Rééquilibrage éditorial du corpus avant promotion (Mihawkis, 01/12)** — orientation à concrétiser progressivement, pas de réécriture automatique :
   - [ ] Préparer les quatre grandes rétrospectives chronologiques : Dragon Ball (origines jusqu'au 23e tournoi), Saiyans–Namek, Cyborgs–Cell, Buu. Mettre en valeur les réussites, les moments iconiques et la construction du récit ; intégrer les renvois vers les études thématiques sans répéter leurs démonstrations. Découpage et architecture à valider.
   - [ ] Concevoir des articles d'admiration argumentée : pourquoi Dragon Ball reste le manga préféré de Mihawkis (point de vue personnel), pourquoi il touche plusieurs générations (hypothèses à documenter), pourquoi le rythme de Toriyama est exemplaire, comment la concision et le langage graphique produisent des moments iconiques. Titres et périmètres à définir avec Mihawkis ; ne pas affirmer l'exclusivité transgénérationnelle sans preuve.
@@ -240,3 +242,5 @@ Format : `JJ/MM — IA — ce qui a été fait (fichiers principaux)`. Ajouter e
 - 01/12 — ChatGPT — Idée de Mihawkis sur la sidération produite par l’introduction de Butta et Ghourd consignée dans les chantiers ; article non modifié.
 
 - 01/12 — ChatGPT — Orientation éditoriale de Mihawkis consignée : rééquilibrer le corpus en rendant visible son admiration pour Dragon Ball, analyser le rythme, les coups de génie graphiques et la portée transgénérationnelle ; projets de rétrospectives et d'article sur le commando Ginyu inscrits aux chantiers. Aucune page publique modifiée.
+
+- 01/12 — ChatGPT — Sujet « Les entraînements » ajouté aux chantiers, rattaché à la catégorie « Distinguer DB de DBZ » ; aucune page publique modifiée.
