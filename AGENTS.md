@@ -114,6 +114,8 @@ ChatGPT produit l'image → Dje la dépose dans le dépôt → Claude l'intègre
 
 ## 5. Chantiers en attente
 
+- **Sound Box — immersion sonore DBZ** (01/12, chantier futur de Mihawkis) : développer une identité sonore inspirée de l'ambiance de l'anime DBZ (Toei) et remplacer progressivement les sons de test. Inventorier les événements existants dans `assets/audio/sounds.json` ; créer des bruitages originaux (aura, charge d'énergie, transformation, déplacement rapide, radar, navigation…) ou utiliser des sons sous licence compatible, documenter leur provenance, tester volume, durée et déclenchements. Mihawkis souhaite explorer la modification des bruitages DBZ ; attention, transformer un enregistrement protégé ne suffit pas à supprimer les droits : ne pas intégrer de sons Toei modifiés sans autorisation ou base juridique vérifiée. Conserver l'activation facultative, désactivée par défaut. Aucun changement audio à ce stade.
+
 - **Catégorie « Distinguer DB de DBZ » — Les entraînements** (01/12, sujet proposé par Mihawkis) : préparer une étude comparative de la place, de la représentation et de la fonction narrative des entraînements dans les deux grandes périodes du manga original. Corpus de planches, problématique précise et thèse à définir avec Mihawkis. Ne pas préjuger de la conclusion ni publier à ce stade.
   - Hypothèse de Mihawkis (01/12) : jusqu’à Kaïô, progression structurée par la transmission maître–élève ; à partir de Namek, rupture de cette dynamique dominante au profit des transformations ; dans la saga Cell, déplacement vers l’enseignement père–fils (Goku–Gohan).
   - Arc Buu : renversement de la hiérarchie pédagogique, les divinités sollicitent l’aide d’une Z-Team devenue trop puissante ; les enfants, d’abord placés au premier plan, sont finalement écartés du dénouement au profit des deux pères, Goku et Vegeta.
@@ -249,3 +251,5 @@ Format : `JJ/MM — IA — ce qui a été fait (fichiers principaux)`. Ajouter e
 - 01/12 — ChatGPT — Sujet « Les entraînements » ajouté aux chantiers, rattaché à la catégorie « Distinguer DB de DBZ » ; aucune page publique modifiée.
 
 - 01/12 — ChatGPT — Précisions de Mihawkis ajoutées au chantier « Les entraînements » : transmission maître–élève jusqu’à Kaïô, transformations à Namek, transmission père–fils dans Cell, inversion de la hiérarchie divine et retour des pères dans Buu. Hypothèse à développer, aucune publication.
+
+- 01/12 — ChatGPT — Chantier futur Sound Box inscrit : identité sonore inspirée de DBZ, bruitages originaux ou autorisés, remplacement progressif des tests et respect du consentement audio. Aucun fichier sonore ou code modifié.
