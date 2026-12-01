@@ -115,6 +115,9 @@ ChatGPT produit l'image → Dje la dépose dans le dépôt → Claude l'intègre
 ## 5. Chantiers en attente
 
 - **Catégorie « Distinguer DB de DBZ » — Les entraînements** (01/12, sujet proposé par Mihawkis) : préparer une étude comparative de la place, de la représentation et de la fonction narrative des entraînements dans les deux grandes périodes du manga original. Corpus de planches, problématique précise et thèse à définir avec Mihawkis. Ne pas préjuger de la conclusion ni publier à ce stade.
+  - Hypothèse de Mihawkis (01/12) : jusqu’à Kaïô, progression structurée par la transmission maître–élève ; à partir de Namek, rupture de cette dynamique dominante au profit des transformations ; dans la saga Cell, déplacement vers l’enseignement père–fils (Goku–Gohan).
+  - Arc Buu : renversement de la hiérarchie pédagogique, les divinités sollicitent l’aide d’une Z-Team devenue trop puissante ; les enfants, d’abord placés au premier plan, sont finalement écartés du dénouement au profit des deux pères, Goku et Vegeta.
+  - À étudier sur les planches : distinguer la disparition d’un modèle narratif dominant de l’absence absolue d’entraînement ou de mentorat (notamment les épisodes de la Z-Sword, du vieux Kaïô Shin et de l’enseignement de la fusion). Ne pas diluer la thèse dans ces exceptions ; les examiner avec Mihawkis.
 
 - **Rééquilibrage éditorial du corpus avant promotion (Mihawkis, 01/12)** — orientation à concrétiser progressivement, pas de réécriture automatique :
   - [ ] Préparer les quatre grandes rétrospectives chronologiques : Dragon Ball (origines jusqu'au 23e tournoi), Saiyans–Namek, Cyborgs–Cell, Buu. Mettre en valeur les réussites, les moments iconiques et la construction du récit ; intégrer les renvois vers les études thématiques sans répéter leurs démonstrations. Découpage et architecture à valider.
@@ -244,3 +247,5 @@ Format : `JJ/MM — IA — ce qui a été fait (fichiers principaux)`. Ajouter e
 - 01/12 — ChatGPT — Orientation éditoriale de Mihawkis consignée : rééquilibrer le corpus en rendant visible son admiration pour Dragon Ball, analyser le rythme, les coups de génie graphiques et la portée transgénérationnelle ; projets de rétrospectives et d'article sur le commando Ginyu inscrits aux chantiers. Aucune page publique modifiée.
 
 - 01/12 — ChatGPT — Sujet « Les entraînements » ajouté aux chantiers, rattaché à la catégorie « Distinguer DB de DBZ » ; aucune page publique modifiée.
+
+- 01/12 — ChatGPT — Précisions de Mihawkis ajoutées au chantier « Les entraînements » : transmission maître–élève jusqu’à Kaïô, transformations à Namek, transmission père–fils dans Cell, inversion de la hiérarchie divine et retour des pères dans Buu. Hypothèse à développer, aucune publication.
