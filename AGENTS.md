@@ -114,6 +114,8 @@ ChatGPT produit l'image → Dje la dépose dans le dépôt → Claude l'intègre
 
 ## 5. Chantiers en attente
 
+- **« Pourquoi Shin est-il si frauduleux ? »** : compléter les références tome, chapitre, page et édition des captures déjà intégrées à l’aperçu.
+
 - **Sound Box — immersion sonore DBZ** (01/12, chantier futur de Mihawkis) : développer une identité sonore inspirée de l'ambiance de l'anime DBZ (Toei) et remplacer progressivement les sons de test. Inventorier les événements existants dans `assets/audio/sounds.json` ; créer des bruitages originaux (aura, charge d'énergie, transformation, déplacement rapide, radar, navigation…) ou utiliser des sons sous licence compatible, documenter leur provenance, tester volume, durée et déclenchements. Mihawkis souhaite explorer la modification des bruitages DBZ ; attention, transformer un enregistrement protégé ne suffit pas à supprimer les droits : ne pas intégrer de sons Toei modifiés sans autorisation ou base juridique vérifiée. Conserver l'activation facultative, désactivée par défaut. Aucun changement audio à ce stade.
 
 - **Catégorie « Distinguer DB de DBZ » — Les entraînements** (01/12, sujet proposé par Mihawkis) : préparer une étude comparative de la place, de la représentation et de la fonction narrative des entraînements dans les deux grandes périodes du manga original. Corpus de planches, problématique précise et thèse à définir avec Mihawkis. Ne pas préjuger de la conclusion ni publier à ce stade.
@@ -253,3 +255,5 @@ Format : `JJ/MM — IA — ce qui a été fait (fichiers principaux)`. Ajouter e
 - 01/12 — ChatGPT — Précisions de Mihawkis ajoutées au chantier « Les entraînements » : transmission maître–élève jusqu’à Kaïô, transformations à Namek, transmission père–fils dans Cell, inversion de la hiérarchie divine et retour des pères dans Buu. Hypothèse à développer, aucune publication.
 
 - 01/12 — ChatGPT — Chantier futur Sound Box inscrit : identité sonore inspirée de DBZ, bruitages originaux ou autorisés, remplacement progressif des tests et respect du consentement audio. Aucun fichier sonore ou code modifié.
+
+- 02/12 — ChatGPT — Aperçu « Pourquoi Shin est-il si frauduleux ? » : section sur Gohan et quiz recentrés sur le rapport de force et le ki, avec l’hypothèse d’un pouvoir propre aux Kaïoshins en réserve. Références des planches à compléter avant finalisation.
