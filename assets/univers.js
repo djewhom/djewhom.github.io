@@ -15,6 +15,7 @@ const articles=[
  {n:'02',world:'archives',t:'Qu’est-ce qu’un retcon ?',d:'Le tisserand à l’œuvre : comprendre les reprises narratives.',u:'/Article-Retcon/article-retcon.html',img:'/Article-Retcon/images/illu-ouverture-tisserand.jpg'},
  {n:'03',world:'namek',t:'Dragon Ball devait s’arrêter à Freezer',d:'Interroger les indices narratifs et la construction de l’arc Freezer.',u:'/La-vraie-fin-de-DB/'},
  {n:'04',world:'gero',t:'L’énigme C-16',d:'Enquête sur le rôle de l’androïde et la réécriture de l’arc.',u:'/article-c16.html',img:'/files/images/c16-hero.jpg'},
+ {n:'15',world:'gero',t:'Le mystère des quatre timelines',d:'Trois histoires familières, une quatrième presque invisible. Une réplique de Piccolo révèle la branche fantôme du premier Trunks.',u:'/article-timelines-v3.html',img:'/timelines-v2/timeline-b-prime.jpg'},
  {n:'05',world:'kaioshin',t:'Goku SSJ3 vs Gros Buu',d:'Relire la mise en scène du combat et les rapports de puissance.',u:'/Goku-SSJ3-vs-gros-Buu/',img:'/Goku-SSJ3-vs-gros-Buu/images/01-domination-initiale.jpg'},
  {n:'06',world:'kaioshin',t:'Pourquoi Ultra Buu existe-t-il ?',d:'Étudier le chaînon entre Super Buu et Kid Buu.',u:'/Pourquoi-Ultra-Buu-existe-t-il-/',img:'/Pourquoi-Ultra-Buu-existe-t-il-/ultra_buu_1.png'},
  {n:'07',world:'kaioshin',t:'Super Buu vs Kid Buu',d:'Comparer ce que le manga établit sur leur puissance.',u:'/Super-Buu-vs-Kid-Buu/article-superbuu-vs-kidbuu.html',img:'/Super-Buu-vs-Kid-Buu/Super%20buu%20vs%20kid%20buu/panel-combat-ssj3.jpg'},
