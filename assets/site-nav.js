@@ -19,6 +19,7 @@
     { g:'La méthode',   n:'14', t:'Dragon Ball : faut-il vraiment tout relier entre les arcs ?', u:'/Article-Lecture-Fluide/', p:'/article-lecture-fluide/', comments:false },
     { g:'Les analyses', n:'03', t:"Dragon Ball devait s'arrêter à Freezer", u:'/La-vraie-fin-de-DB/',                             p:'/la-vraie-fin-de-db/' },
     { g:'Les analyses', n:'04', t:"L'énigme C-16",                          u:'/article-c16.html',                                p:'/article-c16.html' },
+    { g:'Les analyses', n:'15', t:'Le mystère des quatre timelines', u:'/article-timelines-v3.html', p:'/article-timelines-v3.html', comments:false },
     { g:'Les analyses', n:'05', t:'Goku SSJ3 vs Gros Buu',                  u:'/Goku-SSJ3-vs-gros-Buu/',                          p:'/goku-ssj3-vs-gros-buu/' },
     { g:'Les analyses', n:'06', t:'Pourquoi Ultra Buu existe-t-il ?',       u:'/Pourquoi-Ultra-Buu-existe-t-il-/',                p:'/pourquoi-ultra-buu-existe-t-il-/' },
     { g:'Les analyses', n:'07', t:'Super Buu vs Kid Buu',                   u:'/Super-Buu-vs-Kid-Buu/article-superbuu-vs-kidbuu.html', p:'/super-buu-vs-kid-buu/' },
@@ -270,7 +271,7 @@ body > .topnav, body > nav.topnav, body > header.topbar, body > header.site-head
   if(page === 'article') import('/assets/image-viewer.js?v=2').then(function(m){m.mountImageViewer();}).catch(function(e){console.warn('Visionneuse indisponible',e);});
   if(page === 'article') import('/assets/carnet.js?v=10').then(function(m){m.mountReadingTools(ARTICLES[ici],bar);}).catch(function(){import('/assets/magazine.js?v=6').then(function(m){m.mountReadingTools(ARTICLES[ici],bar);}).catch(function(){});});
   if(accueil) import('/assets/carnet.js?v=10').then(function(m){m.mountHomeNotebook();}).catch(function(){});
-  import('/assets/univers.js?v=11').then(function(m){m.mountUnivers(page,ici>=0?ARTICLES[ici]:null);}).catch(function(){});
+  import('/assets/univers.js?v=12').then(function(m){m.mountUnivers(page,ici>=0?ARTICLES[ici]:null);}).catch(function(){});
   /* immersion sonore facultative : désactivée par défaut, voir /assets/audio/README.md */
   import('/assets/audio-manager.js?v=3').then(function(m){m.mountSound(bar);}).catch(function(){});
 
