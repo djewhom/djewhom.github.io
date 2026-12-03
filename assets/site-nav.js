@@ -15,13 +15,12 @@
 
   var ARTICLES = [
     { g:"La méthode", n:'00', t:"Le genre littéraire dicte les outils d’analyse", u:'/Article-Genre-Litteraire/', p:'/article-genre-litteraire/', comments:false },
-    { g:"La méthode", n:'16', t:"Les personnages de Dragon Ball peuvent-ils se tromper ?", u:'/Article-Feats-Statements/', p:'/article-feats-statements/', comments:false },
-    { g:"La méthode", n:'17', t:"Le canon artistique", u:'/Article-Canon-Artistique/', p:'/article-canon-artistique/', comments:false },
-    { g:"Les analyses", n:'18', t:"Pourquoi Shin est-il si frauduleux ?", u:'/shin-apercu-v2/', p:'/shin-apercu-v2/', comments:false },
     { g:'La méthode',   n:'01', t:'Les 3 cercles de lecture',                u:'/Les-3-cercles-de-lectures/article-3cercles_7.html', p:'/les-3-cercles-de-lectures/' },
     { g:'La méthode',   n:'02', t:"Qu'est-ce qu'un retcon ?",               u:'/Article-Retcon/article-retcon.html',              p:'/article-retcon/' },
     { g:'La méthode',   n:'14', t:'Dragon Ball : faut-il vraiment tout relier entre les arcs ?', u:'/Article-Lecture-Fluide/', p:'/article-lecture-fluide/', comments:false },
-    { g:'Les analyses', n:'03', t:"Dragon Ball devait s'arrêter à Freezer", u:'/La-vraie-fin-de-DB/',                             p:'/la-vraie-fin-de-db/' },
+    { g:"La méthode", n:'16', t:"Les personnages de Dragon Ball peuvent-ils se tromper ?", u:'/Article-Feats-Statements/', p:'/article-feats-statements/', comments:false },
+    { g:"La méthode", n:'17', t:"Le canon artistique", u:'/Article-Canon-Artistique/', p:'/article-canon-artistique/', comments:false },
+    { g:'Les analyses', n:'03', t:'Dragon Ball : trois fins réussies et une quatrième avortée ?', u:'/La-vraie-fin-de-DB/',                             p:'/la-vraie-fin-de-db/' },
     { g:'Les analyses', n:'04', t:"L'énigme C-16",                          u:'/article-c16.html',                                p:'/article-c16.html' },
     { g:'Les analyses', n:'15', t:'Le mystère des quatre timelines', u:'/article-timelines-v3.html', p:'/article-timelines-v3.html', comments:false },
     { g:'Les analyses', n:'05', t:'Goku SSJ3 vs Gros Buu',                  u:'/Goku-SSJ3-vs-gros-Buu/',                          p:'/goku-ssj3-vs-gros-buu/' },
@@ -30,6 +29,7 @@
     { g:'Les analyses', n:'08', t:'Super Saiyan : de la légende aux paliers de puissance', u:'/Article-Super-Saiyan/', p:'/article-super-saiyan/' },
     { g:'Les analyses', n:'11', t:'Gotenks SSJ3 vs Super Buu : quand la narration dicte le rapport de force', u:'/Article-Gotenks-SSJ3/', p:'/article-gotenks-ssj3/', comments:false },
     { g:'Les analyses', n:'12', t:'De Gros Buu à Super Buu : anatomie d\'un antagoniste en cours d\'écriture', u:'/Article-Gros-Buu-Super-Buu/', p:'/article-gros-buu-super-buu/', comments:false },
+    { g:"Les analyses", n:'18', t:"Pourquoi Shin est-il si frauduleux ?", u:'/shin-apercu-v2/', p:'/shin-apercu-v2/', comments:false },
     { g:'Boosts magiques / Nerfs magiques', n:'09', t:'Le miracle du Shin Kikoho', u:'/Article-Shin-Kikoho/', p:'/article-shin-kikoho/', comments:false },
     { g:'Boosts magiques / Nerfs magiques', n:'10', t:'C-16 : une puissance de circonstance', u:'/Article-C16-Etreinte/', p:'/article-c16-etreinte/', comments:false },
     { g:'Boosts magiques / Nerfs magiques', n:'13', t:'Le commando Ginyu : de la singularité au nerf magique', u:'/Article-Commando-Ginyu/', p:'/article-commando-ginyu/', comments:false }
