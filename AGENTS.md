@@ -114,6 +114,8 @@ ChatGPT produit l'image → Dje la dépose dans le dépôt → Claude l'intègre
 
 ## 5. Chantiers en attente
 
+- **Goku SSJ3 contre Gros Buu** : intégrer la case japonaise de la réponse à Piccolo lorsque Mihawkis l’aura fournie, vérifier sa formulation en VO et prévoir l’entrée du dossier dans la catégorie « Boosts magiques » lors de la validation de la relecture.
+
 - **Les incohérences de Dragon Ball — « Zenkai : pourquoi disparaît-il après Namek ? »** (03/12, sujet de Mihawkis) : développer un article autonome avec une URL dédiée, facile à retrouver et à partager sur Discord. Prévoir un renvoi depuis l’article 14, « Dragon Ball : faut-il vraiment tout relier entre les arcs ? ».
   - **Point de départ** : après que Dendé soigne Gohan, mis à mal par Buutenks, un lecteur sur Discord a supposé que Gohan avait reçu un Zenkai. La scène montre une guérison. Elle n’établit aucun gain de puissance.
   - **Thèse de Mihawkis** : après Namek, le Zenkai disparaît comme mécanisme récurrent de progression des Saiyans, sans que le manga signale ce changement. Le lecteur peut donc continuer à appliquer la règle apprise sur Namek. C’est cette disparition silencieuse qui constitue la maladresse à analyser.
@@ -265,3 +267,5 @@ Format : `JJ/MM — IA — ce qui a été fait (fichiers principaux)`. Ajouter e
 - 02/12 — ChatGPT — Aperçu « Pourquoi Shin est-il si frauduleux ? » : section sur Gohan et quiz recentrés sur le rapport de force et le ki, avec l’hypothèse d’un pouvoir propre aux Kaïoshins en réserve. Références des planches à compléter avant finalisation.
 
 - 03/12 — ChatGPT — Ajout du chantier d’un article autonome sur le Zenkai, avec le cas Gohan à l’arc Buu et la réutilisation ponctuelle du mécanisme chez Cell.
+
+- 03/12 — ChatGPT — Relecture de Goku SSJ3 contre Gros Buu : réponse à Piccolo, fin possible avec les enfants, deux encadrés dépliables et renvoi vers Boosts magiques (dépôt séparé, commit 62ec015).
