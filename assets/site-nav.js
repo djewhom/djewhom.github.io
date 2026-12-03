@@ -14,6 +14,10 @@
   var DISCORD = 'https://discord.gg/JxMAuBbpQ';
 
   var ARTICLES = [
+    { g:"La méthode", n:'00', t:"Le genre littéraire dicte les outils d’analyse", u:'/Article-Genre-Litteraire/', p:'/article-genre-litteraire/', comments:false },
+    { g:"La méthode", n:'16', t:"Les personnages de Dragon Ball peuvent-ils se tromper ?", u:'/Article-Feats-Statements/', p:'/article-feats-statements/', comments:false },
+    { g:"La méthode", n:'17', t:"Le canon artistique", u:'/Article-Canon-Artistique/', p:'/article-canon-artistique/', comments:false },
+    { g:"Les analyses", n:'18', t:"Pourquoi Shin est-il si frauduleux ?", u:'/shin-apercu-v2/', p:'/shin-apercu-v2/', comments:false },
     { g:'La méthode',   n:'01', t:'Les 3 cercles de lecture',                u:'/Les-3-cercles-de-lectures/article-3cercles_7.html', p:'/les-3-cercles-de-lectures/' },
     { g:'La méthode',   n:'02', t:"Qu'est-ce qu'un retcon ?",               u:'/Article-Retcon/article-retcon.html',              p:'/article-retcon/' },
     { g:'La méthode',   n:'14', t:'Dragon Ball : faut-il vraiment tout relier entre les arcs ?', u:'/Article-Lecture-Fluide/', p:'/article-lecture-fluide/', comments:false },

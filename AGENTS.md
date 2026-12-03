@@ -269,3 +269,5 @@ Format : `JJ/MM — IA — ce qui a été fait (fichiers principaux)`. Ajouter e
 - 03/12 — ChatGPT — Ajout du chantier d’un article autonome sur le Zenkai, avec le cas Gohan à l’arc Buu et la réutilisation ponctuelle du mécanisme chez Cell.
 
 - 03/12 — ChatGPT — Relecture de Goku SSJ3 contre Gros Buu : réponse à Piccolo, fin possible avec les enfants, deux encadrés dépliables et renvoi vers Boosts magiques (dépôt séparé, commit 62ec015).
+
+- 03/12 — ChatGPT — Publication sur validation de Mihawkis de quatre articles déjà rédigés : Shin le frauduleux, Feats vs Statements, Genre littéraire et Canon artistique. Accueil, menu, cursus et sitemap actualisés. Références de Shin et planches complémentaires du Canon artistique à compléter.
