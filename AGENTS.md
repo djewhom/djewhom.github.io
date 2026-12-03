@@ -114,6 +114,12 @@ ChatGPT produit l'image → Dje la dépose dans le dépôt → Claude l'intègre
 
 ## 5. Chantiers en attente
 
+- **Les incohérences de Dragon Ball — « Zenkai : pourquoi disparaît-il après Namek ? »** (03/12, sujet de Mihawkis) : développer un article autonome avec une URL dédiée, facile à retrouver et à partager sur Discord. Prévoir un renvoi depuis l’article 14, « Dragon Ball : faut-il vraiment tout relier entre les arcs ? ».
+  - **Point de départ** : après que Dendé soigne Gohan, mis à mal par Buutenks, un lecteur sur Discord a supposé que Gohan avait reçu un Zenkai. La scène montre une guérison. Elle n’établit aucun gain de puissance.
+  - **Thèse de Mihawkis** : après Namek, le Zenkai disparaît comme mécanisme récurrent de progression des Saiyans, sans que le manga signale ce changement. Le lecteur peut donc continuer à appliquer la règle apprise sur Namek. C’est cette disparition silencieuse qui constitue la maladresse à analyser.
+  - **Le cas Cell** : la réutilisation ponctuelle du mécanisme après sa régénération est une idée efficace pour relancer le combat. Elle rend d’autant plus visible le traitement sélectif d’une règle que le récit avait cessé d’utiliser pour les Saiyans. Appuyer cette lecture sur les scènes et les répliques, sans présumer de l’intention de Toriyama.
+  - **Sources à vérifier** : repartir des planches Saiyans/Namek déjà utilisées dans l’article 14, vérifier la réplique de Cell après sa régénération, puis retrouver la séquence Buutenks → soin de Gohan par Dendé dans la banque manga. Compléter les références après contrôle.
+
 - **« Pourquoi Shin est-il si frauduleux ? »** : compléter les références tome, chapitre, page et édition des captures déjà intégrées à l’aperçu.
 
 - **Sound Box — immersion sonore DBZ** (01/12, chantier futur de Mihawkis) : développer une identité sonore inspirée de l'ambiance de l'anime DBZ (Toei) et remplacer progressivement les sons de test. Inventorier les événements existants dans `assets/audio/sounds.json` ; créer des bruitages originaux (aura, charge d'énergie, transformation, déplacement rapide, radar, navigation…) ou utiliser des sons sous licence compatible, documenter leur provenance, tester volume, durée et déclenchements. Mihawkis souhaite explorer la modification des bruitages DBZ ; attention, transformer un enregistrement protégé ne suffit pas à supprimer les droits : ne pas intégrer de sons Toei modifiés sans autorisation ou base juridique vérifiée. Conserver l'activation facultative, désactivée par défaut. Aucun changement audio à ce stade.
@@ -257,3 +263,5 @@ Format : `JJ/MM — IA — ce qui a été fait (fichiers principaux)`. Ajouter e
 - 01/12 — ChatGPT — Chantier futur Sound Box inscrit : identité sonore inspirée de DBZ, bruitages originaux ou autorisés, remplacement progressif des tests et respect du consentement audio. Aucun fichier sonore ou code modifié.
 
 - 02/12 — ChatGPT — Aperçu « Pourquoi Shin est-il si frauduleux ? » : section sur Gohan et quiz recentrés sur le rapport de force et le ki, avec l’hypothèse d’un pouvoir propre aux Kaïoshins en réserve. Références des planches à compléter avant finalisation.
+
+- 03/12 — ChatGPT — Ajout du chantier d’un article autonome sur le Zenkai, avec le cas Gohan à l’arc Buu et la réutilisation ponctuelle du mécanisme chez Cell.
