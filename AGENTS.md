@@ -114,7 +114,7 @@ ChatGPT produit l'image → Dje la dépose dans le dépôt → Claude l'intègre
 
 ## 5. Chantiers en attente
 
-- **Goku SSJ3 contre Gros Buu** : intégrer la case japonaise de la réponse à Piccolo lorsque Mihawkis l’aura fournie, vérifier sa formulation en VO et prévoir l’entrée du dossier dans la catégorie « Boosts magiques » lors de la validation de la relecture.
+- **Goku SSJ3 contre Gros Buu** : case japonaise intégrée. Sur la PR n°2 du dépôt séparé, faire valider les deux cases du montage, la traduction du texte courant et les références de chapitre. Proposition sur le motif de la relève à valider. Ancienne copie et catégorie du menu en attente de décision.
 
 - **Les incohérences de Dragon Ball — « Zenkai : pourquoi disparaît-il après Namek ? »** (03/12, sujet de Mihawkis) : développer un article autonome avec une URL dédiée, facile à retrouver et à partager sur Discord. Prévoir un renvoi depuis l’article 14, « Dragon Ball : faut-il vraiment tout relier entre les arcs ? ».
   - **Point de départ** : après que Dendé soigne Gohan, mis à mal par Buutenks, un lecteur sur Discord a supposé que Gohan avait reçu un Zenkai. La scène montre une guérison. Elle n’établit aucun gain de puissance.
@@ -271,3 +271,5 @@ Format : `JJ/MM — IA — ce qui a été fait (fichiers principaux)`. Ajouter e
 - 03/12 — ChatGPT — Relecture de Goku SSJ3 contre Gros Buu : réponse à Piccolo, fin possible avec les enfants, deux encadrés dépliables et renvoi vers Boosts magiques (dépôt séparé, commit 62ec015).
 
 - 03/12 — ChatGPT — Publication sur validation de Mihawkis de quatre articles déjà rédigés : Shin le frauduleux, Feats vs Statements, Genre littéraire et Canon artistique. Accueil, menu, cursus et sitemap actualisés. Références de Shin et planches complémentaires du Canon artistique à compléter.
+
+- 04/12 — ChatGPT — Relecture de Goku SSJ3 contre Gros Buu sur `relecture-0412` (PR n°2, commit 69a346e) : comparaison des formes de Buu ramenée aux limites observées du SSJ3, balisage corrigé dans la section V. Pas de fusion. Vérifications de rendu à reprendre après les choix de Mihawkis.
