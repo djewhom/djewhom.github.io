@@ -273,3 +273,5 @@ Format : `JJ/MM — IA — ce qui a été fait (fichiers principaux)`. Ajouter e
 - 03/12 — ChatGPT — Publication sur validation de Mihawkis de quatre articles déjà rédigés : Shin le frauduleux, Feats vs Statements, Genre littéraire et Canon artistique. Accueil, menu, cursus et sitemap actualisés. Références de Shin et planches complémentaires du Canon artistique à compléter.
 
 - 04/12 — ChatGPT — Relecture de Goku SSJ3 contre Gros Buu sur `relecture-0412` (PR n°2, commit 69a346e) : comparaison des formes de Buu ramenée aux limites observées du SSJ3, balisage corrigé dans la section V. Pas de fusion. Vérifications de rendu à reprendre après les choix de Mihawkis.
+
+- 04/12 — ChatGPT — Version finale proposée du dossier Goku contre Gros Buu : titre recentré, épilogue, vignette composée à partir des cases, références de la réponse à Piccolo harmonisées. PR n°2 du dépôt article et branche compagnon pour l’accueil, le menu et le cursus.

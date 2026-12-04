@@ -24,7 +24,7 @@
     { g:'Les analyses', n:'03', t:"Dragon Ball devait s'arrêter à Freezer", u:'/La-vraie-fin-de-DB/',                             p:'/la-vraie-fin-de-db/' },
     { g:'Les analyses', n:'04', t:"L'énigme C-16",                          u:'/article-c16.html',                                p:'/article-c16.html' },
     { g:'Les analyses', n:'15', t:'Le mystère des quatre timelines', u:'/article-timelines-v3.html', p:'/article-timelines-v3.html', comments:false },
-    { g:'Les analyses', n:'05', t:'Goku SSJ3 vs Gros Buu',                  u:'/Goku-SSJ3-vs-gros-Buu/',                          p:'/goku-ssj3-vs-gros-buu/' },
+    { g:'Les analyses', n:'05', t:'Goku pouvait-il vraiment battre Gros Buu ?',                  u:'/Goku-SSJ3-vs-gros-Buu/',                          p:'/goku-ssj3-vs-gros-buu/' },
     { g:'Les analyses', n:'06', t:'Pourquoi Ultra Buu existe-t-il ?',       u:'/Pourquoi-Ultra-Buu-existe-t-il-/',                p:'/pourquoi-ultra-buu-existe-t-il-/' },
     { g:'Les analyses', n:'07', t:'Super Buu vs Kid Buu',                   u:'/Super-Buu-vs-Kid-Buu/article-superbuu-vs-kidbuu.html', p:'/super-buu-vs-kid-buu/' },
     { g:'Les analyses', n:'08', t:'Super Saiyan : de la légende aux paliers de puissance', u:'/Article-Super-Saiyan/', p:'/article-super-saiyan/' },
