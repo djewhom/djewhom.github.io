@@ -292,3 +292,5 @@ Format : `JJ/MM — IA — ce qui a été fait (fichiers principaux)`. Ajouter e
 - 04/12 — ChatGPT — Illustrations de Mihawkis intégrées aux dossiers Feats vs Statements (couverture et vignette), De Gros Buu à Super Buu (couverture verticale) et Les 3 cercles de lecture (deux visuels du premier cercle, un du deuxième).
 
 - 04/12 — ChatGPT — Couvertures de Feats vs Statements et De Gros Buu à Super Buu passées en fond du bandeau de titre, sur demande de Mihawkis.
+
+- 04/12 — ChatGPT — Feats vs Statements et De Gros Buu à Super Buu : les couvertures avec leur titre intégré remplacent le bandeau textuel. Images affichées en entier, avec un titre accessible.
