@@ -288,3 +288,5 @@ Format : `JJ/MM — IA — ce qui a été fait (fichiers principaux)`. Ajouter e
 
 - 04/12 — ChatGPT — Article Goku contre Gros Buu, chapitre 475 : retrait de la mention erronée d’une absorption. Le texte et la légende attribuent à Goku l’identification de l’attaque de Vegeta.
 - 04/12 — ChatGPT — Même article : l’intervention pendant le combat est attribuée à Kaio. Le texte et la légende reprennent son avertissement sur le temps qu’il reste à Goku pour enseigner la fusion.
+
+- 04/12 — ChatGPT — Illustrations de Mihawkis intégrées aux dossiers Feats vs Statements (couverture et vignette), De Gros Buu à Super Buu (couverture verticale) et Les 3 cercles de lecture (deux visuels du premier cercle, un du deuxième).
