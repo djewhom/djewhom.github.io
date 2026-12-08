@@ -1,0 +1,26 @@
+{
+  "_mode_emploi": "Modifier ce fichier pour changer le bloc « Cette semaine » de l'accueil. Aucun code à toucher. Laisser un champ vide (\"\") pour masquer l'élément.",
+  "semaine": "Semaine du 8 décembre 2026",
+  "une": {
+    "etiquette": "Dossier à la une",
+    "titre": "Goku pouvait-il vraiment battre Gros Buu ?",
+    "accroche": "De Piccolo au Kaiōshinkai, deux répliques de Goku changent la lecture du même combat.",
+    "url": "/Goku-SSJ3-vs-gros-Buu/",
+    "image": "/Goku-SSJ3-vs-gros-Buu/images/goku-gros-buu-diptyque.webp"
+  },
+  "question": {
+    "etiquette": "La question du moment",
+    "texte": "Aviez-vous remarqué la contradiction entre les deux répliques de Goku avant de lire ce dossier ?",
+    "lien_dossier": "/Goku-SSJ3-vs-gros-Buu/#reponse-a-piccolo",
+    "libelle_dossier": "Revoir les deux scènes",
+    "libelle_discord": "En débattre sur Discord"
+  },
+  "encart": {
+    "etiquette": "Mis à jour cette semaine",
+    "titre": "Le canon artistique",
+    "texte": "Toto le Lapin et Ackman rejoignent les sources manga du dossier.",
+    "url": "/Article-Canon-Artistique/",
+    "image": "/images/partage/article-canon-artistique.jpg"
+  },
+  "modules_cursus": 6
+}
