@@ -3296,6 +3296,34 @@
   ],
   "pending": [
     {
+      "id": "origines-ch17-toto-bulma-carotte",
+      "arc": "Première quête des Dragon Balls",
+      "scene": "Toto le Lapin transforme Bulma en carotte.",
+      "personnages": [
+        "Toto le Lapin",
+        "Toninjinka",
+        "Bulma"
+      ],
+      "chapitre": 17,
+      "article": "Article-Canon-Artistique/index.html#cases-toto-ackman",
+      "source": "https://fr.dragon-ball-official.com/news/01_1528.html#:~:text=Bulma%20se%20transforme%20en%20carotte",
+      "status": "source officielle VO liée dans le diptyque ; capture d’origine non retrouvée, aucun scan republié"
+    },
+    {
+      "id": "baba-ch104-ackman-rayon-goku",
+      "arc": "Baba la voyante",
+      "scene": "Le rayon d’Ackman touche Goku sans effet.",
+      "personnages": [
+        "Ackman",
+        "Akkuman",
+        "Goku"
+      ],
+      "chapitre": 104,
+      "article": "Article-Canon-Artistique/index.html#cases-toto-ackman",
+      "source": "https://fr.dragon-ball-official.com/news/01_2009.html#:~:text=Il%20frappe%20Goku%20de%20plein%20fouet",
+      "status": "source officielle VO liée dans le diptyque ; capture d’origine non retrouvée, aucun scan republié"
+    },
+    {
       "scene": "Récapitulatif type Polaroïd par Muten Roshi : Goku a grandi, remporté le tournoi et épousé Chichi",
       "arc": "23e tournoi / ouverture Saiyans",
       "status": "mosaïque récapitulative retrouvée : saiyans-kame-sennin-polaroid-recapitulatif ; texte précis victoire/mariage non visible sur cette capture, à vérifier séparément"
