@@ -296,3 +296,5 @@ Format : `JJ/MM — IA — ce qui a été fait (fichiers principaux)`. Ajouter e
 - 04/12 — ChatGPT — Feats vs Statements et De Gros Buu à Super Buu : les couvertures avec leur titre intégré remplacent le bandeau textuel. Images affichées en entier, avec un titre accessible.
 
 - 08/12 — ChatGPT — Canon artistique §04 : diptyque de renvois vers les extraits japonais officiels de Toto le Lapin (ch. 17) et d’Ackman (ch. 104). Références ajoutées à la banque manga ; texte de Mihawkis inchangé, aucun scan importé, aucun fichier partagé modifié.
+
+- 12/12 — ChatGPT — Ajout du cas Chaozu–Shenron et de renvois réciproques entre Feats vs Statements et Retcon. Comparaison avec la charge de Goku contre Kid Buu, la bombe de C-16 et la limite énoncée face aux Saiyans.
