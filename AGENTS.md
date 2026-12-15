@@ -157,6 +157,8 @@ ChatGPT produit l'image → Dje la dépose dans le dépôt → Claude l'intègre
 
 ## 6. À vérifier
 
+- **Retcon §6 — Karin : plante médicinale ou senzu ?** Dans la [case française du ch. 162](https://github.com/djewhom/Article-Retcon/blob/main/images/manga/fig12_karin_plante.webp), Karin parle d’une plante médicinale qu’il a préparée et Goku dit que ses blessures ont disparu en moins d’une journée. Rien dans la case ne nomme un senzu. La [fiche officielle de Karin](https://fr.dragon-ball-official.com/news/01_1638.html) dit qu’il cultive les senzus, pas qu’il les a inventés. Le dictionnaire d’objets du Daizenshū 7 ([traduction non officielle](https://www.kanzenshuu.com/forum/viewtopic.php?t=13080#:~:text=Karin%E2%80%99s%20Medicinal%20Herbs)) distingue les deux remèdes ; le japonais du ch. 162 reste à contrôler sur la planche originale. Ne pas utiliser cette case comme preuve de l’origine des senzus. Le contraste reste valable : ch. 88, effet rassasiant présenté ; ch. 150, guérison immédiate montrée ; ch. 194, rappel de l’usage alimentaire par Krilin. À la prochaine relecture du §6, revoir ensemble le paragraphe et le texte alternatif, sans chercher de nouvelle illustration.
+
 - `sitemap.xml` ne contient pas les articles des dépôts séparés (3 cercles, Retcon, Vraie fin, SSJ3, Ultra Buu, Super vs Kid).
 
 - `Article-C16-Etreinte/` — Relecture de fond à valider avec Dje et Claude : compléter les références de chapitres/pages ; vérifier sur les planches la comparabilité des deux attaques par-derrière et distinguer l’inquiétude visible de Cell de l’intention de se libérer ; distinguer la réparation attestée de l’hypothèse d’une amélioration, sans transformer le silence du récit en preuve. Le schéma reste qualitatif.
@@ -298,3 +300,4 @@ Format : `JJ/MM — IA — ce qui a été fait (fichiers principaux)`. Ajouter e
 - 08/12 — ChatGPT — Canon artistique §04 : diptyque de renvois vers les extraits japonais officiels de Toto le Lapin (ch. 17) et d’Ackman (ch. 104). Références ajoutées à la banque manga ; texte de Mihawkis inchangé, aucun scan importé, aucun fichier partagé modifié.
 
 - 12/12 — ChatGPT — Ajout du cas Chaozu–Shenron et de renvois réciproques entre Feats vs Statements et Retcon. Comparaison avec la charge de Goku contre Kid Buu, la bombe de C-16 et la limite énoncée face aux Saiyans.
+- 15/12 — ChatGPT — Observation sur la plante médicinale de Karin (ch. 162) consignée dans « À vérifier » ; article Retcon inchangé.
