@@ -3295,6 +3295,7 @@
     }
   ],
   "pending": [
+    {"id":"buu-ch501-kikoho-buutenks","arc":"Buu","chapitre":501,"scene":"Tenshinhan intercepte le projectile de Buutenks visant Dendé.","article":"Article-Shin-Kikoho/index.html#kikoho-buutenks","source":"https://fr.dragon-ball-official.com/news/01_4397.html","status":"Vérifier la posture et la formulation sur la planche puis valider le recadrage des captures indexées sur Drive."},
     {
       "id": "origines-ch17-toto-bulma-carotte",
       "arc": "Première quête des Dragon Balls",
@@ -4184,7 +4185,7 @@
         "buu-tenshinhan-intercepte-attaque-buu",
         "buu-tenshinhan-cameo-face-a-buu"
       ],
-      "statut": "à intégrer plus tard, sur instruction de Mihawkis",
+      "statut": "épilogue intégré ; recadrage à valider",
       "observation": "Rapprocher le rôle ponctuel de Tenshinhan dans l’arc Buu du dossier Shin Kikōhō ; ne pas qualifier automatiquement ce passage de boost magique."
     },
     {
