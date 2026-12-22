@@ -114,6 +114,8 @@ ChatGPT produit l'image → Dje la dépose dans le dépôt → Claude l'intègre
 
 ## 5. Chantiers en attente
 
+- **Shin Kikōhō — Buutenks** : épilogue intégré. Vérifier la posture et la formulation de la planche dans le chapitre 501, puis intégrer un recadrage depuis les captures indexées sur Drive si validé.
+
 - **Films Dragon Ball — corpus documentaire et cursus** (sujet de Mihawkis, 22/12) — Chantier de collecte à ouvrir. Constituer une base de référence couvrant tous les films Dragon Ball, consultable autant par film que par thème. Le découpage éditorial viendra après la collecte : un parcours en plusieurs volets avec sommaire, ancres, repères chronologiques et renvois croisés pour retrouver un cas ou une source rapidement.
   - **Comparer film, manga et anime** : relever les scènes, personnages, idées et motifs repris ou réinventés. Pour chaque film, repérer où en étaient le manga et l’anime lors de sa conception et de sa sortie, puis examiner comment le film reprend ou infléchit leur registre narratif à ce moment-là (comédie, aventure, bascule vers le sérieux, retour à un ton plus léger). Distinguer une ressemblance observée d’une inspiration attestée.
   - **Documenter la fabrication** : reconstituer les échanges entre Toei Animation, Toriyama, Shūeisha et ses éditeurs. Relever, quand les sources le permettent, qui propose, écrit, relit ou modifie quoi, ainsi que les réunions, retours sur synopsis, validations et contraintes de calendrier. Rassembler le plus possible de témoignages de Takao Koyama, puis les croiser avec ceux de Toriyama, des éditeurs et des équipes de la Toei.
@@ -186,6 +188,8 @@ ChatGPT produit l'image → Dje la dépose dans le dépôt → Claude l'intègre
 - `Goku-SSJ3-vs-gros-Buu/index.html (2).html` : ancienne copie publiée dans le dépôt, à supprimer avec l'accord de Mihawkis.
 
 ## 7. Journal
+
+- 22/12/2026 — ChatGPT — Ajout de l’épilogue sur le Kikōhō contre Buutenks, avec lien vers la case japonaise du chapitre 501. Vérification du geste et intégration du recadrage à poursuivre.
 
 Format : `JJ/MM — IA — ce qui a été fait (fichiers principaux)`. Ajouter en bas, ne pas effacer.
 
