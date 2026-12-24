@@ -313,3 +313,4 @@ Format : `JJ/MM — IA — ce qui a été fait (fichiers principaux)`. Ajouter e
 - 12/12 — ChatGPT — Ajout du cas Chaozu–Shenron et de renvois réciproques entre Feats vs Statements et Retcon. Comparaison avec la charge de Goku contre Kid Buu, la bombe de C-16 et la limite énoncée face aux Saiyans.
 - 15/12 — ChatGPT — Observation sur la plante médicinale de Karin (ch. 162) consignée dans « À vérifier » ; article Retcon inchangé.
 - 22/12 — ChatGPT — Inscription du chantier Films Dragon Ball dans « Chantiers en attente » avec axes de collecte et premières références Koyama et Toriyama.
+- 24/12 — ChatGPT — Retrait de la dernière phrase de l’introduction (`Article-Retcon/article-retcon.html`).
